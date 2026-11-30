@@ -35,6 +35,12 @@
    "importance": 0.5,
    "asof": "2026-11-27T13:37+05:30",
    "headline": "Tata Steel rises about 1.9% as metal stocks stay firm in weak market"
+  },
+  {
+   "score": 0.0,
+   "importance": 1.0,
+   "asof": "2026-11-30T09:37+05:30",
+   "headline": "Tata Steel in focus as proposed APL Apollo Tubes deal goes to stakeholder review"
   }
  ],
  "SBIN": [
@@ -201,6 +207,12 @@
    "importance": 1.0,
    "asof": "2026-11-25T11:36+05:30",
    "headline": "Zee shares drop about 6% on record date for Rs 600-crore buyback"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-11-30T09:37+05:30",
+   "headline": "Zee Entertainment slid about 6% ahead of Rs 91 buyback window"
   }
  ],
  "GLAND": [
@@ -251,6 +263,12 @@
    "importance": 1.0,
    "asof": "2026-11-27T17:38+05:30",
    "headline": "Shriram Finance slides about 4%, biggest Nifty loser, on growth and asset-quality worries"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.5,
+   "asof": "2026-11-30T09:37+05:30",
+   "headline": "Shriram Finance fell about 4% Friday on RBI audit rumour it denied"
   }
  ],
  "BHARTIARTL": [
@@ -311,6 +329,22 @@
    "importance": 1.0,
    "asof": "2026-11-27T17:38+05:30",
    "headline": "Vedanta group shares climb as copper, aluminium and silver prices rebound"
+  }
+ ],
+ "KEC": [
+  {
+   "score": 0.5,
+   "importance": 1.5,
+   "asof": "2026-11-30T09:37+05:30",
+   "headline": "KEC International secures new orders worth about Rs 1,407 crore"
+  }
+ ],
+ "TECHM": [
+  {
+   "score": 0.1,
+   "importance": 1.0,
+   "asof": "2026-11-30T09:37+05:30",
+   "headline": "Tech Mahindra shares trade ex-bonus from Monday"
   }
  ]
 }
