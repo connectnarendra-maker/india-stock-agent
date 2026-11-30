@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": -0.4,
-   "importance": 2.0,
-   "asof": "2026-11-23T10:37+05:30",
-   "headline": "Tata Steel agrees to buy about $1.67 billion stake in APL Apollo Tubes"
-  },
-  {
    "score": 0.3,
    "importance": 1.0,
    "asof": "2026-11-25T06:36+05:30",
@@ -75,6 +69,12 @@
    "importance": 0.5,
    "asof": "2026-11-27T06:38+05:30",
    "headline": "ICICI Bank slips nearly 2% as banking index eases"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-11-30T11:37+05:30",
+   "headline": "ICICI Bank among top Nifty gainers, up about 1.6% in early trade"
   }
  ],
  "YESBANK": [
@@ -86,12 +86,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-11-23T10:37+05:30",
-   "headline": "TCS leads Indian IT gains despite global AI-driven tech selloff"
-  },
   {
    "score": 0.4,
    "importance": 0.5,
@@ -127,6 +121,12 @@
    "importance": 1.0,
    "asof": "2026-11-27T17:38+05:30",
    "headline": "TCS falls about 2.5% as IT shares lead Friday's market decline"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-11-30T11:37+05:30",
+   "headline": "TCS slips about 0.7% as IT stocks lag Monday's rebound"
   }
  ],
  "HDFCBANK": [
@@ -174,12 +174,6 @@
   }
  ],
  "APLAPOLLO": [
-  {
-   "score": -0.6,
-   "importance": 2.0,
-   "asof": "2026-11-23T10:37+05:30",
-   "headline": "APL Apollo Tubes slides about 14% after Tata Steel stake deal"
-  },
   {
    "score": 0.0,
    "importance": 1.5,
@@ -345,6 +339,22 @@
    "importance": 1.0,
    "asof": "2026-11-30T09:37+05:30",
    "headline": "Tech Mahindra shares trade ex-bonus from Monday"
+  }
+ ],
+ "ITCHOTELS": [
+  {
+   "score": -0.3,
+   "importance": 1.5,
+   "asof": "2026-11-30T11:37+05:30",
+   "headline": "ITC Hotels sees roughly Rs 2,367 crore block deal; BAT likely seller"
+  }
+ ],
+ "IREDA": [
+  {
+   "score": -0.1,
+   "importance": 1.0,
+   "asof": "2026-11-30T11:37+05:30",
+   "headline": "IREDA board to weigh QIP fundraise and postal ballot on December 4"
   }
  ]
 }
