@@ -47,6 +47,12 @@
    "importance": 1.5,
    "asof": "2026-12-01T11:38+05:30",
    "headline": "Tata Steel board meets today to weigh minority feedback on APL Apollo deal"
+  },
+  {
+   "score": 0.2,
+   "importance": 1.5,
+   "asof": "2026-12-01T17:37+05:30",
+   "headline": "Tata Steel to rework APL Apollo specialty-unit sale; Tata Sons plans capital infusion"
   }
  ],
  "ICICIBANK": [
@@ -311,6 +317,12 @@
    "importance": 0.5,
    "asof": "2026-12-01T13:36+05:30",
    "headline": "Bharat Electronics among top Nifty gainers despite weak market"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-01T17:37+05:30",
+   "headline": "Bharat Electronics among top Nifty gainers, closing up about 2.2%"
   }
  ],
  "VAML": [
@@ -431,6 +443,28 @@
    "importance": 0.5,
    "asof": "2026-12-01T13:36+05:30",
    "headline": "Mahindra & Mahindra among top Nifty losers in Tuesday midday trade"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.5,
+   "asof": "2026-12-01T17:37+05:30",
+   "headline": "Mahindra falls about 2% as November volumes trail expectations"
+  }
+ ],
+ "BAJAJ-AUTO": [
+  {
+   "score": -0.5,
+   "importance": 1.0,
+   "asof": "2026-12-01T17:37+05:30",
+   "headline": "Bajaj Auto weakest Nifty stock after flat November sales"
+  }
+ ],
+ "TATAINVEST": [
+  {
+   "score": 0.6,
+   "importance": 1.0,
+   "asof": "2026-12-01T17:37+05:30",
+   "headline": "Tata Investment jumps about 9% on Tata Sons listing reports"
   }
  ]
 }
