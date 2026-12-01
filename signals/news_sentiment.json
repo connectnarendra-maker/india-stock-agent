@@ -41,6 +41,12 @@
    "importance": 1.5,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "Tata Steel board meets 1 Dec on shareholder feedback over APL Apollo deal"
+  },
+  {
+   "score": 0.1,
+   "importance": 1.5,
+   "asof": "2026-12-01T11:38+05:30",
+   "headline": "Tata Steel board meets today to weigh minority feedback on APL Apollo deal"
   }
  ],
  "ICICIBANK": [
@@ -79,6 +85,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "ICICI Bank leads Nifty 50 gainers with 5.7% rise"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-01T11:38+05:30",
+   "headline": "ICICI Bank falls about 2% in early trade, among top Nifty losers"
   }
  ],
  "TCS": [
@@ -123,6 +135,12 @@
    "importance": 0.5,
    "asof": "2026-11-30T11:37+05:30",
    "headline": "TCS slips about 0.7% as IT stocks lag Monday's rebound"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-01T11:38+05:30",
+   "headline": "TCS among top Sensex losers as IT stocks fall up to 2.3% early Tuesday"
   }
  ],
  "HDFCBANK": [
@@ -175,6 +193,12 @@
    "importance": 1.0,
    "asof": "2026-11-25T13:37+05:30",
    "headline": "Tata Steel says APL Apollo will stay listed after stake deal"
+  },
+  {
+   "score": 0.2,
+   "importance": 1.5,
+   "asof": "2026-12-01T11:38+05:30",
+   "headline": "APL Apollo board reviews minority pushback on Tata Steel transaction"
   }
  ],
  "JWL": [
@@ -347,6 +371,12 @@
    "importance": 1.0,
    "asof": "2026-11-30T09:37+05:30",
    "headline": "Tech Mahindra shares trade ex-bonus from Monday"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-01T11:38+05:30",
+   "headline": "Tech Mahindra drops about 3.7% early after approving internal subsidiary merger"
   }
  ],
  "ITCHOTELS": [
@@ -371,6 +401,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "PSU bank index climbs 2.7% after government cites strong state-bank profits"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-01T11:38+05:30",
+   "headline": "SBI slips about 2% early Tuesday as PSU bank index weakens"
   }
  ],
  "MCX": [
@@ -379,6 +415,14 @@
    "importance": 1.0,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "MCX hits record high, market value crosses ₹1 lakh crore"
+  }
+ ],
+ "NCC": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-01T11:38+05:30",
+   "headline": "NCC wins Rs 448 crore buildings order in November"
   }
  ]
 }
