@@ -35,6 +35,12 @@
    "importance": 1.0,
    "asof": "2026-11-30T09:37+05:30",
    "headline": "Tata Steel in focus as proposed APL Apollo Tubes deal goes to stakeholder review"
+  },
+  {
+   "score": -0.2,
+   "importance": 1.5,
+   "asof": "2026-12-01T06:37+05:30",
+   "headline": "Tata Steel board meets 1 Dec on shareholder feedback over APL Apollo deal"
   }
  ],
  "ICICIBANK": [
@@ -67,6 +73,12 @@
    "importance": 0.5,
    "asof": "2026-11-30T11:37+05:30",
    "headline": "ICICI Bank among top Nifty gainers, up about 1.6% in early trade"
+  },
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-01T06:37+05:30",
+   "headline": "ICICI Bank leads Nifty 50 gainers with 5.7% rise"
   }
  ],
  "TCS": [
@@ -114,12 +126,6 @@
   }
  ],
  "HDFCBANK": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-11-23T17:38+05:30",
-   "headline": "HDFC Bank, ICICI Bank among top Nifty losers as Bank Nifty drops 3%"
-  },
   {
    "score": -0.4,
    "importance": 1.0,
@@ -255,6 +261,12 @@
    "importance": 0.5,
    "asof": "2026-11-27T06:38+05:30",
    "headline": "DoT fines Airtel Rs 7.96 lakh over subscriber verification lapse"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-01T06:37+05:30",
+   "headline": "Bharti Airtel among top Nifty gainers, up 3.7%"
   }
  ],
  "BEL": [
@@ -269,6 +281,12 @@
    "importance": 0.5,
    "asof": "2026-11-27T17:38+05:30",
    "headline": "Bharat Electronics tops Nifty gainers with a rise of about 1.7%"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-01T06:37+05:30",
+   "headline": "Bharat Electronics rises over 2% intraday as defence stocks gain"
   }
  ],
  "VAML": [
@@ -307,6 +325,12 @@
    "importance": 1.0,
    "asof": "2026-11-27T17:38+05:30",
    "headline": "Vedanta group shares climb as copper, aluminium and silver prices rebound"
+  },
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-01T06:37+05:30",
+   "headline": "Vedanta gains after parent posts near fourfold jump in half-year profit"
   }
  ],
  "KEC": [
@@ -339,6 +363,22 @@
    "importance": 1.0,
    "asof": "2026-11-30T11:37+05:30",
    "headline": "IREDA board to weigh QIP fundraise and postal ballot on December 4"
+  }
+ ],
+ "SBIN": [
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-01T06:37+05:30",
+   "headline": "PSU bank index climbs 2.7% after government cites strong state-bank profits"
+  }
+ ],
+ "MCX": [
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-01T06:37+05:30",
+   "headline": "MCX hits record high, market value crosses ₹1 lakh crore"
   }
  ]
 }
