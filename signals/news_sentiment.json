@@ -179,6 +179,12 @@
    "importance": 0.5,
    "asof": "2026-11-27T13:37+05:30",
    "headline": "HDFC Bank among major Sensex losers in Friday midday selling"
+  },
+  {
+   "score": 0.0,
+   "importance": 1.0,
+   "asof": "2026-12-01T13:36+05:30",
+   "headline": "HDFC Bank's new CFO Puneet Sharma takes charge from December 1"
   }
  ],
  "APLAPOLLO": [
@@ -311,6 +317,12 @@
    "importance": 0.5,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "Bharat Electronics rises over 2% intraday as defence stocks gain"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-01T13:36+05:30",
+   "headline": "Bharat Electronics among top Nifty gainers despite weak market"
   }
  ],
  "VAML": [
@@ -423,6 +435,14 @@
    "importance": 1.0,
    "asof": "2026-12-01T11:38+05:30",
    "headline": "NCC wins Rs 448 crore buildings order in November"
+  }
+ ],
+ "M&M": [
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-01T13:36+05:30",
+   "headline": "Mahindra & Mahindra among top Nifty losers in Tuesday midday trade"
   }
  ]
 }
