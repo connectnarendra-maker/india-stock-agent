@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-11-25T16:37+05:30",
-   "headline": "Tata Steel extends slide, ends as weakest Nifty 50 stock Wednesday"
-  },
-  {
    "score": 0.3,
    "importance": 1.0,
    "asof": "2026-11-27T06:38+05:30",
@@ -129,6 +123,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T11:38+05:30",
    "headline": "TCS among top Sensex losers as IT stocks fall up to 2.3% early Tuesday"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-02T16:37+05:30",
+   "headline": "TCS down about 4% by midday, among top Nifty losers"
   }
  ],
  "HDFCBANK": [
@@ -225,6 +225,12 @@
    "importance": 0.5,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "Bharti Airtel among top Nifty gainers, up 3.7%"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-02T16:37+05:30",
+   "headline": "Bharti Airtel slips about 2.3% in Wednesday midday trade"
   }
  ],
  "BEL": [
