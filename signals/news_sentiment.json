@@ -85,6 +85,12 @@
    "importance": 0.5,
    "asof": "2026-12-02T06:38+05:30",
    "headline": "ICICI Bank slips about 2.3% as banks weaken before RBI policy"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-02T10:37+05:30",
+   "headline": "ICICI Bank closed 2.3% lower Tuesday at Rs 1,646"
   }
  ],
  "TCS": [
@@ -457,6 +463,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T17:37+05:30",
    "headline": "Bajaj Auto weakest Nifty stock after flat November sales"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-02T10:37+05:30",
+   "headline": "Bajaj Auto was the steepest Nifty faller Tuesday, down 3%"
   }
  ],
  "TATAINVEST": [
@@ -489,6 +501,14 @@
    "importance": 0.5,
    "asof": "2026-12-02T06:38+05:30",
    "headline": "Afcons Infrastructure jumps 20% to upper circuit"
+  }
+ ],
+ "TMPV": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-02T10:37+05:30",
+   "headline": "Tata Motors Passenger Vehicles led Nifty gainers Tuesday, up 3.45%"
   }
  ]
 }
