@@ -147,12 +147,6 @@
   {
    "score": 0.5,
    "importance": 1.0,
-   "asof": "2026-11-25T11:36+05:30",
-   "headline": "HDFC Bank leads as Bank Nifty climbs to a record high"
-  },
-  {
-   "score": 0.5,
-   "importance": 1.0,
    "asof": "2026-11-25T12:36+05:30",
    "headline": "HDFC Bank up about 3.5% as Bank Nifty rebounds"
   },
@@ -195,21 +189,7 @@
    "headline": "APL Apollo deal with Tata Steel restructured; asset transfers called off"
   }
  ],
- "JWL": [
-  {
-   "score": 0.7,
-   "importance": 1.5,
-   "asof": "2026-11-25T11:36+05:30",
-   "headline": "Jupiter Wagons hits 20% upper circuit on metro-coach JV with Korea's Woojin"
-  }
- ],
  "ZEEL": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-11-25T11:36+05:30",
-   "headline": "Zee shares drop about 6% on record date for Rs 600-crore buyback"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
