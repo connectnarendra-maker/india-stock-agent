@@ -51,12 +51,6 @@
  ],
  "ICICIBANK": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-11-25T09:36+05:30",
-   "headline": "ICICI Bank rises about 3% as banks rebound at market open"
-  },
-  {
    "score": 0.5,
    "importance": 1.0,
    "asof": "2026-11-25T12:36+05:30",
@@ -144,12 +138,6 @@
   }
  ],
  "HDFCBANK": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-11-25T09:36+05:30",
-   "headline": "HDFC Bank leads Sensex gainers in strong opening rally"
-  },
   {
    "score": 0.5,
    "importance": 1.0,
