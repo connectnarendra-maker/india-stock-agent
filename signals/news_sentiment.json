@@ -1,18 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-11-25T06:36+05:30",
-   "headline": "APL Apollo stake seen strengthening Tata Steel's position against rival steelmakers"
-  },
-  {
-   "score": 0.2,
-   "importance": 1.0,
-   "asof": "2026-11-25T06:36+05:30",
-   "headline": "Analysts stay constructive on Tata Steel while flagging APL Apollo deal risks"
-  },
-  {
    "score": -0.4,
    "importance": 1.0,
    "asof": "2026-11-25T16:37+05:30",
@@ -53,6 +41,12 @@
    "importance": 1.5,
    "asof": "2026-12-01T17:37+05:30",
    "headline": "Tata Steel to rework APL Apollo specialty-unit sale; Tata Sons plans capital infusion"
+  },
+  {
+   "score": 0.3,
+   "importance": 2.0,
+   "asof": "2026-12-02T06:38+05:30",
+   "headline": "Tata Steel drops Rs 28,000 crore APL Apollo asset deal, keeps revised open offer"
   }
  ],
  "ICICIBANK": [
@@ -91,6 +85,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T11:38+05:30",
    "headline": "ICICI Bank falls about 2% in early trade, among top Nifty losers"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-02T06:38+05:30",
+   "headline": "ICICI Bank slips about 2.3% as banks weaken before RBI policy"
   }
  ],
  "TCS": [
@@ -183,12 +183,6 @@
  ],
  "APLAPOLLO": [
   {
-   "score": 0.0,
-   "importance": 1.5,
-   "asof": "2026-11-25T06:36+05:30",
-   "headline": "Tata Steel deal for about 26% of APL Apollo valued near ₹15,511 crore, open offer follows"
-  },
-  {
    "score": 0.2,
    "importance": 1.0,
    "asof": "2026-11-25T13:37+05:30",
@@ -199,6 +193,12 @@
    "importance": 1.5,
    "asof": "2026-12-01T11:38+05:30",
    "headline": "APL Apollo board reviews minority pushback on Tata Steel transaction"
+  },
+  {
+   "score": -0.2,
+   "importance": 1.5,
+   "asof": "2026-12-02T06:38+05:30",
+   "headline": "APL Apollo deal with Tata Steel restructured; asset transfers called off"
   }
  ],
  "JWL": [
@@ -449,6 +449,12 @@
    "importance": 1.5,
    "asof": "2026-12-01T17:37+05:30",
    "headline": "Mahindra falls about 2% as November volumes trail expectations"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.5,
+   "asof": "2026-12-02T06:38+05:30",
+   "headline": "M&M falls about 4%, top Sensex loser after flat November SUV sales"
   }
  ],
  "BAJAJ-AUTO": [
@@ -465,6 +471,30 @@
    "importance": 1.0,
    "asof": "2026-12-01T17:37+05:30",
    "headline": "Tata Investment jumps about 9% on Tata Sons listing reports"
+  }
+ ],
+ "HEGAM": [
+  {
+   "score": 0.6,
+   "importance": 1.5,
+   "asof": "2026-12-02T06:38+05:30",
+   "headline": "HEG Advanced Materials hits 20% upper circuit on anode MoU and promoter buying"
+  }
+ ],
+ "MTARTECH": [
+  {
+   "score": 0.5,
+   "importance": 1.0,
+   "asof": "2026-12-02T06:38+05:30",
+   "headline": "MTAR Technologies locks 20% upper circuit, closing near Rs 7,039"
+  }
+ ],
+ "AFCONS": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-02T06:38+05:30",
+   "headline": "Afcons Infrastructure jumps 20% to upper circuit"
   }
  ]
 }
