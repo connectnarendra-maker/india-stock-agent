@@ -51,12 +51,6 @@
  ],
  "ICICIBANK": [
   {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-11-25T12:36+05:30",
-   "headline": "ICICI Bank gains over 3% in banking sector recovery"
-  },
-  {
    "score": -0.2,
    "importance": 0.5,
    "asof": "2026-11-27T06:38+05:30",
@@ -94,12 +88,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": 0.4,
-   "importance": 0.5,
-   "asof": "2026-11-25T12:36+05:30",
-   "headline": "TCS among IT gainers as Nifty IT rises about 2%"
-  },
   {
    "score": -0.1,
    "importance": 1.5,
@@ -144,12 +132,6 @@
   }
  ],
  "HDFCBANK": [
-  {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-11-25T12:36+05:30",
-   "headline": "HDFC Bank up about 3.5% as Bank Nifty rebounds"
-  },
   {
    "score": 0.3,
    "importance": 0.5,
