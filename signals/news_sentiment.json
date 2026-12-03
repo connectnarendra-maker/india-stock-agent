@@ -95,12 +95,6 @@
  ],
  "TCS": [
   {
-   "score": -0.1,
-   "importance": 1.5,
-   "asof": "2026-11-26T15:37+05:30",
-   "headline": "TCS gains as Tata Trusts challenge Chandrasekaran reappointment ahead of board meet"
-  },
-  {
    "score": 0.4,
    "importance": 1.0,
    "asof": "2026-11-27T06:38+05:30",
@@ -185,6 +179,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T10:37+05:30",
    "headline": "HDFC Bank among early Sensex gainers on Thursday"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-03T15:37+05:30",
+   "headline": "HDFC Bank among early gainers as Sensex opens higher Thursday"
   }
  ],
  "APLAPOLLO": [
