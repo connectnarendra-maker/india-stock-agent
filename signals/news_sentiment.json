@@ -147,6 +147,12 @@
    "importance": 1.0,
    "asof": "2026-12-02T17:38+05:30",
    "headline": "TCS down about 4% as Nifty IT index slides 2.4%"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-03T06:37+05:30",
+   "headline": "TCS among top Nifty losers as IT index drops 2.2%"
   }
  ],
  "HDFCBANK": [
@@ -167,6 +173,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T13:36+05:30",
    "headline": "HDFC Bank's new CFO Puneet Sharma takes charge from December 1"
+  },
+  {
+   "score": -0.2,
+   "importance": 1.5,
+   "asof": "2026-12-03T06:37+05:30",
+   "headline": "HDFC Bank slips about 2% as new CFO Puneet Sharma takes over"
   }
  ],
  "APLAPOLLO": [
@@ -255,6 +267,12 @@
    "importance": 0.5,
    "asof": "2026-12-02T16:37+05:30",
    "headline": "Bharti Airtel slips about 2.3% in Wednesday midday trade"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-03T06:37+05:30",
+   "headline": "Airtel regains spot as India's second most valuable listed company"
   }
  ],
  "BEL": [
