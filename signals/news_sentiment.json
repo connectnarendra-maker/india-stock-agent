@@ -233,6 +233,12 @@
    "importance": 1.0,
    "asof": "2026-12-03T07:37+05:30",
    "headline": "Jio Platforms in focus over new venture with Accenture, $240 million each"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-03T16:37+05:30",
+   "headline": "Reliance was the largest drag on the indices Thursday"
   }
  ],
  "SHRIRAMFIN": [
@@ -341,6 +347,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T13:37+05:30",
    "headline": "Bharat Electronics among Nifty gainers at noon, up about 1.6%"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-03T16:37+05:30",
+   "headline": "Bharat Electronics among morning gainers as markets turn lower"
   }
  ],
  "VAML": [
@@ -437,6 +449,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T11:38+05:30",
    "headline": "SBI slips about 2% early Tuesday as PSU bank index weakens"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-03T16:37+05:30",
+   "headline": "SBI slips 1.5% as PSU bank index posts the steepest sector fall"
   }
  ],
  "MCX": [
@@ -581,6 +599,12 @@
    "importance": 1.0,
    "asof": "2026-12-02T13:38+05:30",
    "headline": "Founder-linked entity sells about 2% of Paytm via block deal"
+  },
+  {
+   "score": -0.2,
+   "importance": 1.0,
+   "asof": "2026-12-03T16:37+05:30",
+   "headline": "Large block deal worth about Rs 2,233 crore in One 97 Communications"
   }
  ],
  "IDEA": [
@@ -589,6 +613,12 @@
    "importance": 1.0,
    "asof": "2026-12-02T17:38+05:30",
    "headline": "Nomura upgrades Vodafone Idea, citing tariff and fundraising triggers"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-03T16:37+05:30",
+   "headline": "Vodafone Idea among early Nifty gainers in weak Thursday market"
   }
  ],
  "BSE": [
@@ -629,6 +659,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T13:37+05:30",
    "headline": "Max Healthcare leads Nifty gainers at midday, up about 3.5%"
+  },
+  {
+   "score": 0.5,
+   "importance": 1.0,
+   "asof": "2026-12-03T16:37+05:30",
+   "headline": "Max Healthcare jumps nearly 6%, leading Nifty gainers"
   }
  ],
  "ULTRACEMCO": [
