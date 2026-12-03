@@ -53,6 +53,12 @@
    "importance": 0.5,
    "asof": "2026-12-02T17:38+05:30",
    "headline": "Brokerages split on Tata Steel after revised APL Apollo deal"
+  },
+  {
+   "score": 0.2,
+   "importance": 1.5,
+   "asof": "2026-12-03T17:38+05:30",
+   "headline": "Tata Steel scraps asset-sale pacts with APL Apollo, keeps 26% stake purchase"
   }
  ],
  "ICICIBANK": [
@@ -303,6 +309,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T11:37+05:30",
    "headline": "Bharti Airtel among Sensex laggards in Thursday morning trade"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-03T17:38+05:30",
+   "headline": "Airtel loses 24 lakh active users in October amid elevated churn"
   }
  ],
  "BEL": [
@@ -455,6 +467,12 @@
    "importance": 1.0,
    "asof": "2026-12-03T16:37+05:30",
    "headline": "SBI slips 1.5% as PSU bank index posts the steepest sector fall"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-03T17:38+05:30",
+   "headline": "SBI falls 1.5%, among top Nifty losers as PSU bank index slides"
   }
  ],
  "MCX": [
@@ -619,6 +637,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T16:37+05:30",
    "headline": "Vodafone Idea among early Nifty gainers in weak Thursday market"
+  },
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-03T17:38+05:30",
+   "headline": "Vodafone Idea adds active subscribers for first time in ten months"
   }
  ],
  "BSE": [
