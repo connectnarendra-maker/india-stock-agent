@@ -329,6 +329,12 @@
    "importance": 0.5,
    "asof": "2026-12-01T17:37+05:30",
    "headline": "Bharat Electronics among top Nifty gainers, closing up about 2.2%"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-03T12:37+05:30",
+   "headline": "Bharat Electronics tops early Nifty gainers on Thursday"
   }
  ],
  "VAML": [
@@ -577,6 +583,14 @@
    "importance": 1.0,
    "asof": "2026-12-02T17:38+05:30",
    "headline": "Nomura upgrades Vodafone Idea, citing tariff and fundraising triggers"
+  }
+ ],
+ "BSE": [
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-03T12:37+05:30",
+   "headline": "BSE shares rise after Sebi clears derivatives on MSCI BSE India index"
   }
  ]
 }
