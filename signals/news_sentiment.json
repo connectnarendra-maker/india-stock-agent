@@ -335,6 +335,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T12:37+05:30",
    "headline": "Bharat Electronics tops early Nifty gainers on Thursday"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-03T13:37+05:30",
+   "headline": "Bharat Electronics among Nifty gainers at noon, up about 1.6%"
   }
  ],
  "VAML": [
@@ -591,6 +597,46 @@
    "importance": 1.0,
    "asof": "2026-12-03T12:37+05:30",
    "headline": "BSE shares rise after Sebi clears derivatives on MSCI BSE India index"
+  }
+ ],
+ "CYIENT": [
+  {
+   "score": 0.7,
+   "importance": 1.5,
+   "asof": "2026-12-03T13:37+05:30",
+   "headline": "Cyient jumps about 10% to 52-week high on $145 million telecom deal"
+  }
+ ],
+ "FORTIS": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-03T13:37+05:30",
+   "headline": "Fortis Healthcare gains up to 6% ahead of board meet on fundraising"
+  }
+ ],
+ "VOLTAS": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-03T13:37+05:30",
+   "headline": "Air-conditioner makers including Voltas rise on planned January price hikes"
+  }
+ ],
+ "MAXHEALTH": [
+  {
+   "score": 0.4,
+   "importance": 0.5,
+   "asof": "2026-12-03T13:37+05:30",
+   "headline": "Max Healthcare leads Nifty gainers at midday, up about 3.5%"
+  }
+ ],
+ "ULTRACEMCO": [
+  {
+   "score": -0.4,
+   "importance": 0.5,
+   "asof": "2026-12-03T13:37+05:30",
+   "headline": "UltraTech Cement tops Nifty losers at midday, down about 2.6%"
   }
  ]
 }
