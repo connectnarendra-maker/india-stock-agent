@@ -179,6 +179,12 @@
    "importance": 1.5,
    "asof": "2026-12-03T06:37+05:30",
    "headline": "HDFC Bank slips about 2% as new CFO Puneet Sharma takes over"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-03T10:37+05:30",
+   "headline": "HDFC Bank among early Sensex gainers on Thursday"
   }
  ],
  "APLAPOLLO": [
@@ -279,6 +285,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T06:37+05:30",
    "headline": "Airtel regains spot as India's second most valuable listed company"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-03T10:37+05:30",
+   "headline": "Bharti Airtel among early Sensex laggards on Thursday"
   }
  ],
  "BEL": [
