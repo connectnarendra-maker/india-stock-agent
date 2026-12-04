@@ -321,12 +321,6 @@
  ],
  "VAML": [
   {
-   "score": 0.1,
-   "importance": 0.5,
-   "asof": "2026-11-27T14:37+05:30",
-   "headline": "Vedanta Aluminium Metal gains about 2% in morning trade, no clear trigger"
-  },
-  {
    "score": 0.4,
    "importance": 1.0,
    "asof": "2026-11-27T17:38+05:30",
@@ -691,6 +685,22 @@
    "importance": 0.5,
    "asof": "2026-12-04T13:37+05:30",
    "headline": "HCL Tech among top Nifty gainers on policy day"
+  }
+ ],
+ "KOTAKBANK": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T15:36+05:30",
+   "headline": "Kotak Mahindra Bank up about 2% as lenders rally after RBI hike"
+  }
+ ],
+ "BANKINDIA": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T15:36+05:30",
+   "headline": "Bank of India gains about 3.6% as PSU banks rise after RBI decision"
   }
  ]
 }
