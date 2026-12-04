@@ -91,12 +91,6 @@
   {
    "score": -0.3,
    "importance": 0.5,
-   "asof": "2026-11-27T11:37+05:30",
-   "headline": "TCS among top Nifty 50 losers as IT index leads Friday decline"
-  },
-  {
-   "score": -0.3,
-   "importance": 0.5,
    "asof": "2026-11-27T13:37+05:30",
    "headline": "TCS among top Sensex drags as Nifty IT drops over 1% Friday"
   },
@@ -179,6 +173,12 @@
    "importance": 0.5,
    "asof": "2026-12-04T10:36+05:30",
    "headline": "HDFC Bank down about 1% early, among top Nifty losers before RBI decision"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-04T11:37+05:30",
+   "headline": "HDFC Bank rises about 1.5% as lenders rally after RBI rate hike"
   }
  ],
  "APLAPOLLO": [
