@@ -47,6 +47,12 @@
    "importance": 1.5,
    "asof": "2026-12-03T17:38+05:30",
    "headline": "Tata Steel scraps asset-sale pacts with APL Apollo, keeps 26% stake purchase"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-04T17:37+05:30",
+   "headline": "Tata Steel among Friday's Sensex laggards"
   }
  ],
  "ICICIBANK": [
@@ -85,6 +91,12 @@
    "importance": 1.0,
    "asof": "2026-12-04T13:37+05:30",
    "headline": "ICICI Bank adds 1–2% in bank-led rally after RBI decision"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T17:37+05:30",
+   "headline": "ICICI Bank gains about 1.2% as private banks rise after policy"
   }
  ],
  "TCS": [
@@ -129,6 +141,12 @@
    "importance": 0.5,
    "asof": "2026-12-04T10:36+05:30",
    "headline": "TCS gains about 2.2% early as IT stocks lead Friday's Nifty gainers"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T17:37+05:30",
+   "headline": "TCS rises about 1.8% as IT index leads gains"
   }
  ],
  "HDFCBANK": [
@@ -173,6 +191,12 @@
    "importance": 1.0,
    "asof": "2026-12-04T13:37+05:30",
    "headline": "HDFC Bank trades modestly higher as banks gain post-policy"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-04T17:37+05:30",
+   "headline": "HDFC Bank among Sensex laggards despite broader bank rally"
   }
  ],
  "APLAPOLLO": [
@@ -219,12 +243,6 @@
  ],
  "SHRIRAMFIN": [
   {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-11-27T16:37+05:30",
-   "headline": "Shriram Finance finishes as the weakest Nifty 50 stock on Friday"
-  },
-  {
    "score": -0.5,
    "importance": 1.0,
    "asof": "2026-11-27T17:38+05:30",
@@ -235,6 +253,12 @@
    "importance": 1.5,
    "asof": "2026-11-30T09:37+05:30",
    "headline": "Shriram Finance fell about 4% Friday on RBI audit rumour it denied"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T17:37+05:30",
+   "headline": "Shriram Finance slips about 1.4% as financials lag"
   }
  ],
  "BHARTIARTL": [
@@ -325,22 +349,6 @@
    "importance": 1.0,
    "asof": "2026-11-27T17:38+05:30",
    "headline": "Vedanta Aluminium Metal gains as LME aluminium prices firm"
-  }
- ],
- "BEML": [
-  {
-   "score": 0.6,
-   "importance": 1.0,
-   "asof": "2026-11-27T16:37+05:30",
-   "headline": "BEML jumps about 15% as defence index climbs 3.5% on order pipeline"
-  }
- ],
- "SOLARINDS": [
-  {
-   "score": 0.4,
-   "importance": 0.5,
-   "asof": "2026-11-27T16:37+05:30",
-   "headline": "Solar Industries gains about 7% in broad defence-stock rally"
   }
  ],
  "VEDL": [
@@ -607,6 +615,12 @@
    "importance": 1.0,
    "asof": "2026-12-03T17:38+05:30",
    "headline": "Vodafone Idea adds active subscribers for first time in ten months"
+  },
+  {
+   "score": 0.1,
+   "importance": 0.5,
+   "asof": "2026-12-04T17:37+05:30",
+   "headline": "Vodafone Idea edges up 0.3% on heavy volume"
   }
  ],
  "BSE": [
@@ -701,6 +715,14 @@
    "importance": 0.5,
    "asof": "2026-12-04T15:36+05:30",
    "headline": "Bank of India gains about 3.6% as PSU banks rise after RBI decision"
+  }
+ ],
+ "YESBANK": [
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-04T17:37+05:30",
+   "headline": "Yes Bank up about 1.2% among most-traded stocks"
   }
  ]
 }
