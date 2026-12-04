@@ -473,6 +473,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T17:38+05:30",
    "headline": "SBI falls 1.5%, among top Nifty losers as PSU bank index slides"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T06:37+05:30",
+   "headline": "SBI among Nifty's biggest losers, down 1.5% as PSU bank index falls"
   }
  ],
  "MCX": [
@@ -481,6 +487,12 @@
    "importance": 1.0,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "MCX hits record high, market value crosses ₹1 lakh crore"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T06:37+05:30",
+   "headline": "MCX rises 3.6%, among top midcap gainers on 3 Dec"
   }
  ],
  "NCC": [
