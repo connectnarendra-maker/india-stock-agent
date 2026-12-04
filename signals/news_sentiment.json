@@ -135,6 +135,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T06:37+05:30",
    "headline": "TCS among top Nifty losers as IT index drops 2.2%"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T10:36+05:30",
+   "headline": "TCS gains about 2.2% early as IT stocks lead Friday's Nifty gainers"
   }
  ],
  "HDFCBANK": [
@@ -167,6 +173,12 @@
    "importance": 0.5,
    "asof": "2026-12-03T15:37+05:30",
    "headline": "HDFC Bank among early gainers as Sensex opens higher Thursday"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-04T10:36+05:30",
+   "headline": "HDFC Bank down about 1% early, among top Nifty losers before RBI decision"
   }
  ],
  "APLAPOLLO": [
@@ -667,6 +679,14 @@
    "importance": 0.5,
    "asof": "2026-12-03T13:37+05:30",
    "headline": "UltraTech Cement tops Nifty losers at midday, down about 2.6%"
+  }
+ ],
+ "IDFCFIRSTB": [
+  {
+   "score": 0.0,
+   "importance": 1.5,
+   "asof": "2026-12-04T10:36+05:30",
+   "headline": "IDFC First Bank plans Rs 7,500 crore fundraise at Rs 84.09 per share"
   }
  ]
 }
