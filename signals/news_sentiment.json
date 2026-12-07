@@ -101,12 +101,6 @@
  ],
  "TCS": [
   {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-11-27T17:38+05:30",
-   "headline": "TCS falls about 2.5% as IT shares lead Friday's market decline"
-  },
-  {
    "score": -0.2,
    "importance": 0.5,
    "asof": "2026-11-30T11:37+05:30",
@@ -243,12 +237,6 @@
  ],
  "SHRIRAMFIN": [
   {
-   "score": -0.5,
-   "importance": 1.0,
-   "asof": "2026-11-27T17:38+05:30",
-   "headline": "Shriram Finance slides about 4%, biggest Nifty loser, on growth and asset-quality worries"
-  },
-  {
    "score": -0.4,
    "importance": 1.5,
    "asof": "2026-11-30T09:37+05:30",
@@ -303,12 +291,6 @@
   {
    "score": 0.3,
    "importance": 0.5,
-   "asof": "2026-11-27T17:38+05:30",
-   "headline": "Bharat Electronics tops Nifty gainers with a rise of about 1.7%"
-  },
-  {
-   "score": 0.3,
-   "importance": 0.5,
    "asof": "2026-12-01T06:37+05:30",
    "headline": "Bharat Electronics rises over 2% intraday as defence stocks gain"
   },
@@ -343,21 +325,7 @@
    "headline": "Bharat Electronics among morning gainers as markets turn lower"
   }
  ],
- "VAML": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-11-27T17:38+05:30",
-   "headline": "Vedanta Aluminium Metal gains as LME aluminium prices firm"
-  }
- ],
  "VEDL": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-11-27T17:38+05:30",
-   "headline": "Vedanta group shares climb as copper, aluminium and silver prices rebound"
-  },
   {
    "score": 0.4,
    "importance": 1.0,
