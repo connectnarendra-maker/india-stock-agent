@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.0,
-   "importance": 1.0,
-   "asof": "2026-11-30T09:37+05:30",
-   "headline": "Tata Steel in focus as proposed APL Apollo Tubes deal goes to stakeholder review"
-  },
-  {
    "score": -0.2,
    "importance": 1.5,
    "asof": "2026-12-01T06:37+05:30",
@@ -213,14 +207,6 @@
    "headline": "Brokerages revise views on APL Apollo after Tata Steel restructures deal"
   }
  ],
- "ZEEL": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-11-30T09:37+05:30",
-   "headline": "Zee Entertainment slid about 6% ahead of Rs 91 buyback window"
-  }
- ],
  "RELIANCE": [
   {
    "score": 0.2,
@@ -236,12 +222,6 @@
   }
  ],
  "SHRIRAMFIN": [
-  {
-   "score": -0.4,
-   "importance": 1.5,
-   "asof": "2026-11-30T09:37+05:30",
-   "headline": "Shriram Finance fell about 4% Friday on RBI audit rumour it denied"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
@@ -333,21 +313,7 @@
    "headline": "Vedanta gains after parent posts near fourfold jump in half-year profit"
   }
  ],
- "KEC": [
-  {
-   "score": 0.5,
-   "importance": 1.5,
-   "asof": "2026-11-30T09:37+05:30",
-   "headline": "KEC International secures new orders worth about Rs 1,407 crore"
-  }
- ],
  "TECHM": [
-  {
-   "score": 0.1,
-   "importance": 1.0,
-   "asof": "2026-11-30T09:37+05:30",
-   "headline": "Tech Mahindra shares trade ex-bonus from Monday"
-  },
   {
    "score": -0.2,
    "importance": 0.5,
