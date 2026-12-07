@@ -51,12 +51,6 @@
  ],
  "ICICIBANK": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-11-30T11:37+05:30",
-   "headline": "ICICI Bank among top Nifty gainers, up about 1.6% in early trade"
-  },
-  {
    "score": 0.4,
    "importance": 1.0,
    "asof": "2026-12-01T06:37+05:30",
@@ -94,12 +88,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-11-30T11:37+05:30",
-   "headline": "TCS slips about 0.7% as IT stocks lag Monday's rebound"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
@@ -319,22 +307,6 @@
    "importance": 0.5,
    "asof": "2026-12-01T11:38+05:30",
    "headline": "Tech Mahindra drops about 3.7% early after approving internal subsidiary merger"
-  }
- ],
- "ITCHOTELS": [
-  {
-   "score": -0.3,
-   "importance": 1.5,
-   "asof": "2026-11-30T11:37+05:30",
-   "headline": "ITC Hotels sees roughly Rs 2,367 crore block deal; BAT likely seller"
-  }
- ],
- "IREDA": [
-  {
-   "score": -0.1,
-   "importance": 1.0,
-   "asof": "2026-11-30T11:37+05:30",
-   "headline": "IREDA board to weigh QIP fundraise and postal ballot on December 4"
   }
  ],
  "SBIN": [
