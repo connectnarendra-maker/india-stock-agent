@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": -0.2,
-   "importance": 1.5,
-   "asof": "2026-12-01T06:37+05:30",
-   "headline": "Tata Steel board meets 1 Dec on shareholder feedback over APL Apollo deal"
-  },
-  {
    "score": 0.1,
    "importance": 1.5,
    "asof": "2026-12-01T11:38+05:30",
@@ -50,12 +44,6 @@
   }
  ],
  "ICICIBANK": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-01T06:37+05:30",
-   "headline": "ICICI Bank leads Nifty 50 gainers with 5.7% rise"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
@@ -231,12 +219,6 @@
  ],
  "BHARTIARTL": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-01T06:37+05:30",
-   "headline": "Bharti Airtel among top Nifty gainers, up 3.7%"
-  },
-  {
    "score": -0.3,
    "importance": 0.5,
    "asof": "2026-12-02T16:37+05:30",
@@ -275,12 +257,6 @@
  ],
  "BEL": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-01T06:37+05:30",
-   "headline": "Bharat Electronics rises over 2% intraday as defence stocks gain"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-01T13:36+05:30",
@@ -311,14 +287,6 @@
    "headline": "Bharat Electronics among morning gainers as markets turn lower"
   }
  ],
- "VEDL": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-01T06:37+05:30",
-   "headline": "Vedanta gains after parent posts near fourfold jump in half-year profit"
-  }
- ],
  "TECHM": [
   {
    "score": -0.2,
@@ -328,12 +296,6 @@
   }
  ],
  "SBIN": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-01T06:37+05:30",
-   "headline": "PSU bank index climbs 2.7% after government cites strong state-bank profits"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
@@ -366,12 +328,6 @@
   }
  ],
  "MCX": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-01T06:37+05:30",
-   "headline": "MCX hits record high, market value crosses ₹1 lakh crore"
-  },
   {
    "score": 0.3,
    "importance": 0.5,
