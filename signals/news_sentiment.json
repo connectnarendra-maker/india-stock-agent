@@ -121,12 +121,6 @@
  ],
  "HDFCBANK": [
   {
-   "score": 0.0,
-   "importance": 1.0,
-   "asof": "2026-12-01T13:36+05:30",
-   "headline": "HDFC Bank's new CFO Puneet Sharma takes charge from December 1"
-  },
-  {
    "score": -0.2,
    "importance": 1.5,
    "asof": "2026-12-03T06:37+05:30",
@@ -251,12 +245,6 @@
  ],
  "BEL": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-01T13:36+05:30",
-   "headline": "Bharat Electronics among top Nifty gainers despite weak market"
-  },
-  {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-01T17:37+05:30",
@@ -322,12 +310,6 @@
   }
  ],
  "M&M": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-01T13:36+05:30",
-   "headline": "Mahindra & Mahindra among top Nifty losers in Tuesday midday trade"
-  },
   {
    "score": -0.4,
    "importance": 1.5,
