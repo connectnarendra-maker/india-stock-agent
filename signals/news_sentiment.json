@@ -47,6 +47,12 @@
    "importance": 0.5,
    "asof": "2026-12-08T16:36+05:30",
    "headline": "Tata Steel among Nifty top gainers, up about 1.7% Tuesday"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-08T17:36+05:30",
+   "headline": "Tata Steel among leading Nifty gainers as metals advance"
   }
  ],
  "ICICIBANK": [
@@ -303,6 +309,12 @@
    "importance": 1.0,
    "asof": "2026-12-08T16:36+05:30",
    "headline": "Bharat Electronics was Nifty's biggest loser Tuesday, down about 3%"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-08T17:36+05:30",
+   "headline": "Bharat Electronics was the top Nifty loser on Tuesday, down about 3%"
   }
  ],
  "SBIN": [
@@ -329,6 +341,12 @@
    "importance": 1.0,
    "asof": "2026-12-04T13:37+05:30",
    "headline": "SBI edges up about 0.9% as bank stocks rally after rate hike"
+  },
+  {
+   "score": -0.1,
+   "importance": 0.5,
+   "asof": "2026-12-08T17:36+05:30",
+   "headline": "SBI slips 0.6% as banking stocks weigh on the market"
   }
  ],
  "MCX": [
@@ -521,6 +539,12 @@
    "importance": 1.0,
    "asof": "2026-12-03T13:37+05:30",
    "headline": "Fortis Healthcare gains up to 6% ahead of board meet on fundraising"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.5,
+   "asof": "2026-12-08T17:36+05:30",
+   "headline": "Fortis to buy 99.2% of Gleneagles Healthcare India for about $235 million"
   }
  ],
  "VOLTAS": [
@@ -685,6 +709,14 @@
    "importance": 1.5,
    "asof": "2026-12-08T16:36+05:30",
    "headline": "Bajaj Finance raises FY27 AUM and profit growth guidance"
+  }
+ ],
+ "GODREJPROP": [
+  {
+   "score": 0.5,
+   "importance": 1.0,
+   "asof": "2026-12-08T17:36+05:30",
+   "headline": "Godrej Properties gains 4.6% on record sales at new Mumbai project"
   }
  ]
 }
