@@ -41,6 +41,12 @@
    "importance": 0.5,
    "asof": "2026-12-04T17:37+05:30",
    "headline": "Tata Steel among Friday's Sensex laggards"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-08T11:36+05:30",
+   "headline": "Tata Steel among Sensex gainers in Tuesday morning trade"
   }
  ],
  "ICICIBANK": [
@@ -73,6 +79,12 @@
    "importance": 0.5,
    "asof": "2026-12-04T17:37+05:30",
    "headline": "ICICI Bank gains about 1.2% as private banks rise after policy"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-08T11:36+05:30",
+   "headline": "ICICI Bank among Sensex gainers in Tuesday morning session"
   }
  ],
  "TCS": [
