@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.1,
-   "importance": 1.5,
-   "asof": "2026-12-01T11:38+05:30",
-   "headline": "Tata Steel board meets today to weigh minority feedback on APL Apollo deal"
-  },
-  {
    "score": 0.2,
    "importance": 1.5,
    "asof": "2026-12-01T17:37+05:30",
@@ -52,12 +46,6 @@
  "ICICIBANK": [
   {
    "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-01T11:38+05:30",
-   "headline": "ICICI Bank falls about 2% in early trade, among top Nifty losers"
-  },
-  {
-   "score": -0.3,
    "importance": 0.5,
    "asof": "2026-12-02T06:38+05:30",
    "headline": "ICICI Bank slips about 2.3% as banks weaken before RBI policy"
@@ -88,12 +76,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-01T11:38+05:30",
-   "headline": "TCS among top Sensex losers as IT stocks fall up to 2.3% early Tuesday"
-  },
   {
    "score": -0.4,
    "importance": 1.0,
@@ -189,12 +171,6 @@
  ],
  "APLAPOLLO": [
   {
-   "score": 0.2,
-   "importance": 1.5,
-   "asof": "2026-12-01T11:38+05:30",
-   "headline": "APL Apollo board reviews minority pushback on Tata Steel transaction"
-  },
-  {
    "score": -0.2,
    "importance": 1.5,
    "asof": "2026-12-02T06:38+05:30",
@@ -227,6 +203,12 @@
    "importance": 0.5,
    "asof": "2026-12-04T17:37+05:30",
    "headline": "Shriram Finance slips about 1.4% as financials lag"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-08T12:37+05:30",
+   "headline": "Shriram Finance among top Nifty gainers mid-morning, up over 2%"
   }
  ],
  "BHARTIARTL": [
@@ -297,23 +279,15 @@
    "importance": 0.5,
    "asof": "2026-12-03T16:37+05:30",
    "headline": "Bharat Electronics among morning gainers as markets turn lower"
-  }
- ],
- "TECHM": [
+  },
   {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-01T11:38+05:30",
-   "headline": "Tech Mahindra drops about 3.7% early after approving internal subsidiary merger"
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-08T12:37+05:30",
+   "headline": "BEL is Nifty's biggest loser at noon, down nearly 3% on heavy volume"
   }
  ],
  "SBIN": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-01T11:38+05:30",
-   "headline": "SBI slips about 2% early Tuesday as PSU bank index weakens"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
@@ -345,14 +319,6 @@
    "importance": 0.5,
    "asof": "2026-12-04T06:37+05:30",
    "headline": "MCX rises 3.6%, among top midcap gainers on 3 Dec"
-  }
- ],
- "NCC": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-01T11:38+05:30",
-   "headline": "NCC wins Rs 448 crore buildings order in November"
   }
  ],
  "M&M": [
