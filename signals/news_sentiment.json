@@ -648,5 +648,29 @@
    "asof": "2026-12-07T15:37+05:30",
    "headline": "Indian Oil board approves projects worth about ₹16,649 crore"
   }
+ ],
+ "BHARATFORG": [
+  {
+   "score": 0.6,
+   "importance": 1.5,
+   "asof": "2026-12-08T09:36+05:30",
+   "headline": "Bharat Forge-led consortium reportedly wins fifth-gen fighter development project"
+  }
+ ],
+ "BEML": [
+  {
+   "score": 0.5,
+   "importance": 1.5,
+   "asof": "2026-12-08T09:36+05:30",
+   "headline": "BEML part of consortium reportedly picked for fighter jet programme"
+  }
+ ],
+ "DATAPATTNS": [
+  {
+   "score": 0.5,
+   "importance": 1.5,
+   "asof": "2026-12-08T09:36+05:30",
+   "headline": "Data Patterns in consortium reportedly selected for fifth-gen fighter work"
+  }
  ]
 }
