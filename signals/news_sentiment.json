@@ -47,6 +47,12 @@
    "importance": 1.0,
    "asof": "2026-12-09T10:38+05:30",
    "headline": "Tata Steel's APL Apollo open offer set for 15-29 January 2027"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-09T14:37+05:30",
+   "headline": "Tata Steel among top Nifty gainers in Tuesday's session"
   }
  ],
  "ICICIBANK": [
@@ -315,6 +321,12 @@
    "importance": 1.5,
    "asof": "2026-12-09T10:38+05:30",
    "headline": "BEL slid about 4% after its consortium reportedly lost the AMCA fighter bid"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-09T14:37+05:30",
+   "headline": "Bharat Electronics among top Nifty losers on Tuesday"
   }
  ],
  "SBIN": [
@@ -377,53 +389,7 @@
    "headline": "M&M up 1-2% as Nifty Auto gained about 2% on Tuesday"
   }
  ],
- "LENSKART": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-02T13:38+05:30",
-   "headline": "SoftBank arm sells about 1.5% of Lenskart via block deal at a discount"
-  }
- ],
- "MEESHO": [
-  {
-   "score": -0.2,
-   "importance": 1.0,
-   "asof": "2026-12-02T13:38+05:30",
-   "headline": "SoftBank fund offloads Meesho stake in block deal; MSCI inclusion may bring inflows"
-  }
- ],
- "PWL": [
-  {
-   "score": 0.3,
-   "importance": 1.5,
-   "asof": "2026-12-02T13:38+05:30",
-   "headline": "PhysicsWallah board clears phased buys of College Vidya and TeamLease EdTech"
-  }
- ],
- "TITAGARH": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-02T13:38+05:30",
-   "headline": "Titagarh Rail wins Rs 82 crore Pune Metro maintenance contract"
-  }
- ],
- "WELCORP": [
-  {
-   "score": 0.4,
-   "importance": 1.5,
-   "asof": "2026-12-02T13:38+05:30",
-   "headline": "Welspun Corp's Saudi associate bags about Rs 1,140 crore Aramco contracts"
-  }
- ],
  "PAYTM": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-02T13:38+05:30",
-   "headline": "Founder-linked entity sells about 2% of Paytm via block deal"
-  },
   {
    "score": -0.2,
    "importance": 1.0,
