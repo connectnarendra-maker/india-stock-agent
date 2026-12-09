@@ -179,6 +179,12 @@
    "importance": 0.5,
    "asof": "2026-12-04T17:37+05:30",
    "headline": "HDFC Bank among Sensex laggards despite broader bank rally"
+  },
+  {
+   "score": -0.1,
+   "importance": 0.5,
+   "asof": "2026-12-09T15:36+05:30",
+   "headline": "HDFC Bank among early Sensex laggards on Wednesday"
   }
  ],
  "APLAPOLLO": [
@@ -207,6 +213,12 @@
    "importance": 0.5,
    "asof": "2026-12-08T16:36+05:30",
    "headline": "Reliance was the biggest drag on Nifty in Tuesday's session"
+  },
+  {
+   "score": -0.1,
+   "importance": 0.5,
+   "asof": "2026-12-09T15:36+05:30",
+   "headline": "Reliance trades lower in early Wednesday session"
   }
  ],
  "SHRIRAMFIN": [
