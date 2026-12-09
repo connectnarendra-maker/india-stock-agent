@@ -417,6 +417,12 @@
    "importance": 1.0,
    "asof": "2026-12-03T16:37+05:30",
    "headline": "Large block deal worth about Rs 2,233 crore in One 97 Communications"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-09T11:36+05:30",
+   "headline": "Paytm slips about 3% after large discounted block deal"
   }
  ],
  "IDEA": [
@@ -675,6 +681,22 @@
    "importance": 1.0,
    "asof": "2026-12-09T10:38+05:30",
    "headline": "Navin Fluorine board to weigh a stock split on 11 December"
+  }
+ ],
+ "TRIDENT": [
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-09T11:36+05:30",
+   "headline": "Trident rises about 4% after receiving US patent for fitted-sheet technology"
+  }
+ ],
+ "HUDCO": [
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-09T11:36+05:30",
+   "headline": "HUDCO gains nearly 3% on reported ₹5,000 crore Dharavi project financing"
   }
  ]
 }
