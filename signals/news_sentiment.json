@@ -89,12 +89,6 @@
  ],
  "TCS": [
   {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-12-02T16:37+05:30",
-   "headline": "TCS down about 4% by midday, among top Nifty losers"
-  },
-  {
    "score": -0.5,
    "importance": 1.0,
    "asof": "2026-12-02T17:38+05:30",
@@ -242,12 +236,6 @@
   }
  ],
  "BHARTIARTL": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-02T16:37+05:30",
-   "headline": "Bharti Airtel slips about 2.3% in Wednesday midday trade"
-  },
   {
    "score": 0.3,
    "importance": 0.5,
