@@ -41,15 +41,15 @@
    "importance": 0.5,
    "asof": "2026-12-08T17:36+05:30",
    "headline": "Tata Steel among leading Nifty gainers as metals advance"
+  },
+  {
+   "score": 0.0,
+   "importance": 1.0,
+   "asof": "2026-12-09T10:38+05:30",
+   "headline": "Tata Steel's APL Apollo open offer set for 15-29 January 2027"
   }
  ],
  "ICICIBANK": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-02T10:37+05:30",
-   "headline": "ICICI Bank closed 2.3% lower Tuesday at Rs 1,646"
-  },
   {
    "score": 0.2,
    "importance": 1.0,
@@ -303,6 +303,12 @@
    "importance": 0.5,
    "asof": "2026-12-08T17:36+05:30",
    "headline": "Bharat Electronics was the top Nifty loser on Tuesday, down about 3%"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.5,
+   "asof": "2026-12-09T10:38+05:30",
+   "headline": "BEL slid about 4% after its consortium reportedly lost the AMCA fighter bid"
   }
  ],
  "SBIN": [
@@ -357,22 +363,6 @@
    "importance": 0.5,
    "asof": "2026-12-09T06:38+05:30",
    "headline": "M&M up 1-2% as Nifty Auto gained about 2% on Tuesday"
-  }
- ],
- "BAJAJ-AUTO": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-02T10:37+05:30",
-   "headline": "Bajaj Auto was the steepest Nifty faller Tuesday, down 3%"
-  }
- ],
- "TMPV": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-02T10:37+05:30",
-   "headline": "Tata Motors Passenger Vehicles led Nifty gainers Tuesday, up 3.45%"
   }
  ],
  "LENSKART": [
@@ -669,6 +659,22 @@
    "importance": 1.0,
    "asof": "2026-12-09T06:38+05:30",
    "headline": "DLF climbs nearly 3% as realty index rebounds after Godrej Properties record sales"
+  }
+ ],
+ "VAML": [
+  {
+   "score": 0.2,
+   "importance": 1.0,
+   "asof": "2026-12-09T10:38+05:30",
+   "headline": "Vedanta Aluminium Metal adds three new aluminium billet variants"
+  }
+ ],
+ "NAVINFLUOR": [
+  {
+   "score": 0.2,
+   "importance": 1.0,
+   "asof": "2026-12-09T10:38+05:30",
+   "headline": "Navin Fluorine board to weigh a stock split on 11 December"
   }
  ]
 }
