@@ -265,6 +265,12 @@
    "importance": 0.5,
    "asof": "2026-12-08T16:36+05:30",
    "headline": "Bharti Airtel among top drags on Nifty Tuesday"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-09T12:37+05:30",
+   "headline": "Bharti Airtel among stocks weighing on Sensex in Tuesday's session"
   }
  ],
  "BEL": [
@@ -633,6 +639,12 @@
    "importance": 1.0,
    "asof": "2026-12-08T14:37+05:30",
    "headline": "Adani Power falls about 6% on heavy volume by midday"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.5,
+   "asof": "2026-12-09T12:37+05:30",
+   "headline": "GQG Partners sells about 2.9% of Adani Power in block deals"
   }
  ],
  "LGEINDIA": [
@@ -697,6 +709,14 @@
    "importance": 1.0,
    "asof": "2026-12-09T11:36+05:30",
    "headline": "HUDCO gains nearly 3% on reported ₹5,000 crore Dharavi project financing"
+  }
+ ],
+ "TITAN": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-09T12:37+05:30",
+   "headline": "Titan leads Nifty gainers as consumer durables index climbs"
   }
  ]
 }
