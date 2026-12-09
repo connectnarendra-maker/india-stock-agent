@@ -1,18 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.2,
-   "importance": 1.5,
-   "asof": "2026-12-01T17:37+05:30",
-   "headline": "Tata Steel to rework APL Apollo specialty-unit sale; Tata Sons plans capital infusion"
-  },
-  {
-   "score": 0.3,
-   "importance": 2.0,
-   "asof": "2026-12-02T06:38+05:30",
-   "headline": "Tata Steel drops Rs 28,000 crore APL Apollo asset deal, keeps revised open offer"
-  },
-  {
    "score": 0.1,
    "importance": 1.5,
    "asof": "2026-12-02T17:38+05:30",
@@ -59,12 +47,6 @@
   {
    "score": -0.3,
    "importance": 0.5,
-   "asof": "2026-12-02T06:38+05:30",
-   "headline": "ICICI Bank slips about 2.3% as banks weaken before RBI policy"
-  },
-  {
-   "score": -0.3,
-   "importance": 0.5,
    "asof": "2026-12-02T10:37+05:30",
    "headline": "ICICI Bank closed 2.3% lower Tuesday at Rs 1,646"
   },
@@ -91,6 +73,12 @@
    "importance": 0.5,
    "asof": "2026-12-08T16:36+05:30",
    "headline": "ICICI Bank was the largest positive contributor to Nifty Tuesday"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-09T06:38+05:30",
+   "headline": "ICICI Bank gained 1-2% on Tuesday as private lenders outperformed"
   }
  ],
  "TCS": [
@@ -135,6 +123,12 @@
    "importance": 1.0,
    "asof": "2026-12-07T16:37+05:30",
    "headline": "TCS gains about 4% as IT stocks drive late-session rally"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-09T06:38+05:30",
+   "headline": "TCS named first integrator for Mistral's crash-simulation AI model"
   }
  ],
  "HDFCBANK": [
@@ -183,12 +177,6 @@
  ],
  "APLAPOLLO": [
   {
-   "score": -0.2,
-   "importance": 1.5,
-   "asof": "2026-12-02T06:38+05:30",
-   "headline": "APL Apollo deal with Tata Steel restructured; asset transfers called off"
-  },
-  {
    "score": 0.3,
    "importance": 1.0,
    "asof": "2026-12-02T17:38+05:30",
@@ -227,6 +215,12 @@
    "importance": 0.5,
    "asof": "2026-12-08T12:37+05:30",
    "headline": "Shriram Finance among top Nifty gainers mid-morning, up over 2%"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-09T06:38+05:30",
+   "headline": "Shriram Finance rose 1-2% on Tuesday with NBFC peers"
   }
  ],
  "BHARTIARTL": [
@@ -274,12 +268,6 @@
   }
  ],
  "BEL": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-01T17:37+05:30",
-   "headline": "Bharat Electronics among top Nifty gainers, closing up about 2.2%"
-  },
   {
    "score": 0.2,
    "importance": 0.5,
@@ -359,18 +347,6 @@
  ],
  "M&M": [
   {
-   "score": -0.4,
-   "importance": 1.5,
-   "asof": "2026-12-01T17:37+05:30",
-   "headline": "Mahindra falls about 2% as November volumes trail expectations"
-  },
-  {
-   "score": -0.4,
-   "importance": 1.5,
-   "asof": "2026-12-02T06:38+05:30",
-   "headline": "M&M falls about 4%, top Sensex loser after flat November SUV sales"
-  },
-  {
    "score": 0.1,
    "importance": 1.0,
    "asof": "2026-12-02T07:37+05:30",
@@ -381,52 +357,20 @@
    "importance": 0.5,
    "asof": "2026-12-07T15:37+05:30",
    "headline": "M&M trades about 1.3% lower in early Monday session"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-09T06:38+05:30",
+   "headline": "M&M up 1-2% as Nifty Auto gained about 2% on Tuesday"
   }
  ],
  "BAJAJ-AUTO": [
-  {
-   "score": -0.5,
-   "importance": 1.0,
-   "asof": "2026-12-01T17:37+05:30",
-   "headline": "Bajaj Auto weakest Nifty stock after flat November sales"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
    "asof": "2026-12-02T10:37+05:30",
    "headline": "Bajaj Auto was the steepest Nifty faller Tuesday, down 3%"
-  }
- ],
- "TATAINVEST": [
-  {
-   "score": 0.6,
-   "importance": 1.0,
-   "asof": "2026-12-01T17:37+05:30",
-   "headline": "Tata Investment jumps about 9% on Tata Sons listing reports"
-  }
- ],
- "HEGAM": [
-  {
-   "score": 0.6,
-   "importance": 1.5,
-   "asof": "2026-12-02T06:38+05:30",
-   "headline": "HEG Advanced Materials hits 20% upper circuit on anode MoU and promoter buying"
-  }
- ],
- "MTARTECH": [
-  {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-12-02T06:38+05:30",
-   "headline": "MTAR Technologies locks 20% upper circuit, closing near Rs 7,039"
-  }
- ],
- "AFCONS": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-02T06:38+05:30",
-   "headline": "Afcons Infrastructure jumps 20% to upper circuit"
   }
  ],
  "TMPV": [
@@ -515,6 +459,12 @@
    "importance": 0.5,
    "asof": "2026-12-04T17:37+05:30",
    "headline": "Vodafone Idea edges up 0.3% on heavy volume"
+  },
+  {
+   "score": 0.1,
+   "importance": 1.0,
+   "asof": "2026-12-09T06:38+05:30",
+   "headline": "DoT extends Vodafone Idea spectrum assignment in four circles by three months"
   }
  ],
  "BSE": [
@@ -717,6 +667,14 @@
    "importance": 1.0,
    "asof": "2026-12-08T17:36+05:30",
    "headline": "Godrej Properties gains 4.6% on record sales at new Mumbai project"
+  }
+ ],
+ "DLF": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-09T06:38+05:30",
+   "headline": "DLF climbs nearly 3% as realty index rebounds after Godrej Properties record sales"
   }
  ]
 }
