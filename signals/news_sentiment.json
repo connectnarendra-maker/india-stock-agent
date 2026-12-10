@@ -213,12 +213,6 @@
  ],
  "BEL": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-03T13:37+05:30",
-   "headline": "Bharat Electronics among Nifty gainers at noon, up about 1.6%"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-03T16:37+05:30",
@@ -355,21 +349,7 @@
    "headline": "DoT extends Vodafone Idea spectrum assignment in four circles by three months"
   }
  ],
- "CYIENT": [
-  {
-   "score": 0.7,
-   "importance": 1.5,
-   "asof": "2026-12-03T13:37+05:30",
-   "headline": "Cyient jumps about 10% to 52-week high on $145 million telecom deal"
-  }
- ],
  "FORTIS": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-03T13:37+05:30",
-   "headline": "Fortis Healthcare gains up to 6% ahead of board meet on fundraising"
-  },
   {
    "score": 0.3,
    "importance": 1.5,
@@ -377,34 +357,12 @@
    "headline": "Fortis to buy 99.2% of Gleneagles Healthcare India for about $235 million"
   }
  ],
- "VOLTAS": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-03T13:37+05:30",
-   "headline": "Air-conditioner makers including Voltas rise on planned January price hikes"
-  }
- ],
  "MAXHEALTH": [
-  {
-   "score": 0.4,
-   "importance": 0.5,
-   "asof": "2026-12-03T13:37+05:30",
-   "headline": "Max Healthcare leads Nifty gainers at midday, up about 3.5%"
-  },
   {
    "score": 0.5,
    "importance": 1.0,
    "asof": "2026-12-03T16:37+05:30",
    "headline": "Max Healthcare jumps nearly 6%, leading Nifty gainers"
-  }
- ],
- "ULTRACEMCO": [
-  {
-   "score": -0.4,
-   "importance": 0.5,
-   "asof": "2026-12-03T13:37+05:30",
-   "headline": "UltraTech Cement tops Nifty losers at midday, down about 2.6%"
   }
  ],
  "IDFCFIRSTB": [
