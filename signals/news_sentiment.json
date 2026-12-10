@@ -109,12 +109,6 @@
  ],
  "HDFCBANK": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-03T15:37+05:30",
-   "headline": "HDFC Bank among early gainers as Sensex opens higher Thursday"
-  },
-  {
    "score": -0.3,
    "importance": 0.5,
    "asof": "2026-12-04T10:36+05:30",
@@ -146,12 +140,6 @@
   }
  ],
  "RELIANCE": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-03T16:37+05:30",
-   "headline": "Reliance was the largest drag on the indices Thursday"
-  },
   {
    "score": -0.2,
    "importance": 0.5,
@@ -213,12 +201,6 @@
  ],
  "BEL": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-03T16:37+05:30",
-   "headline": "Bharat Electronics among morning gainers as markets turn lower"
-  },
-  {
    "score": -0.4,
    "importance": 1.0,
    "asof": "2026-12-08T12:37+05:30",
@@ -250,12 +232,6 @@
   }
  ],
  "SBIN": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-03T16:37+05:30",
-   "headline": "SBI slips 1.5% as PSU bank index posts the steepest sector fall"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
@@ -311,12 +287,6 @@
  ],
  "PAYTM": [
   {
-   "score": -0.2,
-   "importance": 1.0,
-   "asof": "2026-12-03T16:37+05:30",
-   "headline": "Large block deal worth about Rs 2,233 crore in One 97 Communications"
-  },
-  {
    "score": -0.4,
    "importance": 1.0,
    "asof": "2026-12-09T11:36+05:30",
@@ -324,12 +294,6 @@
   }
  ],
  "IDEA": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-03T16:37+05:30",
-   "headline": "Vodafone Idea among early Nifty gainers in weak Thursday market"
-  },
   {
    "score": 0.4,
    "importance": 1.0,
@@ -355,14 +319,6 @@
    "importance": 1.5,
    "asof": "2026-12-08T17:36+05:30",
    "headline": "Fortis to buy 99.2% of Gleneagles Healthcare India for about $235 million"
-  }
- ],
- "MAXHEALTH": [
-  {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-12-03T16:37+05:30",
-   "headline": "Max Healthcare jumps nearly 6%, leading Nifty gainers"
   }
  ],
  "IDFCFIRSTB": [
