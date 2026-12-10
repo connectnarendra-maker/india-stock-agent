@@ -213,12 +213,6 @@
  ],
  "BEL": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-03T12:37+05:30",
-   "headline": "Bharat Electronics tops early Nifty gainers on Thursday"
-  },
-  {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-03T13:37+05:30",
@@ -359,14 +353,6 @@
    "importance": 1.0,
    "asof": "2026-12-09T06:38+05:30",
    "headline": "DoT extends Vodafone Idea spectrum assignment in four circles by three months"
-  }
- ],
- "BSE": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-03T12:37+05:30",
-   "headline": "BSE shares rise after Sebi clears derivatives on MSCI BSE India index"
   }
  ],
  "CYIENT": [
