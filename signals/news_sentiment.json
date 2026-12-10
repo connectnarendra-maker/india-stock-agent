@@ -153,12 +153,6 @@
  ],
  "RELIANCE": [
   {
-   "score": 0.2,
-   "importance": 1.0,
-   "asof": "2026-12-03T07:37+05:30",
-   "headline": "Jio Platforms in focus over new venture with Accenture, $240 million each"
-  },
-  {
    "score": -0.2,
    "importance": 0.5,
    "asof": "2026-12-03T16:37+05:30",
@@ -639,6 +633,30 @@
    "importance": 0.5,
    "asof": "2026-12-09T12:37+05:30",
    "headline": "Titan leads Nifty gainers as consumer durables index climbs"
+  }
+ ],
+ "ETERNAL": [
+  {
+   "score": 0.5,
+   "importance": 1.0,
+   "asof": "2026-12-10T08:36+05:30",
+   "headline": "Eternal hits 52-week high, up 6% on quick-commerce competitive shift"
+  }
+ ],
+ "POWERGRID": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-10T08:36+05:30",
+   "headline": "Power Grid gains 2.4% after board panel clears Rs 374 crore OPGW project"
+  }
+ ],
+ "INFY": [
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-10T08:36+05:30",
+   "headline": "Infosys rises about 2% on AI-led transformation deal with Titan Group"
   }
  ]
 }
