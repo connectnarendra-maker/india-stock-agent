@@ -1,18 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.1,
-   "importance": 1.5,
-   "asof": "2026-12-02T17:38+05:30",
-   "headline": "Tata Steel scraps Rs 28,000 crore asset sale to APL Apollo, trims stake buy"
-  },
-  {
-   "score": -0.1,
-   "importance": 0.5,
-   "asof": "2026-12-02T17:38+05:30",
-   "headline": "Brokerages split on Tata Steel after revised APL Apollo deal"
-  },
-  {
    "score": 0.2,
    "importance": 1.5,
    "asof": "2026-12-03T17:38+05:30",
@@ -88,12 +76,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": -0.5,
-   "importance": 1.0,
-   "asof": "2026-12-02T17:38+05:30",
-   "headline": "TCS down about 4% as Nifty IT index slides 2.4%"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
@@ -179,14 +161,6 @@
    "importance": 0.5,
    "asof": "2026-12-09T15:36+05:30",
    "headline": "HDFC Bank among early Sensex laggards on Wednesday"
-  }
- ],
- "APLAPOLLO": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-02T17:38+05:30",
-   "headline": "Brokerages revise views on APL Apollo after Tata Steel restructures deal"
   }
  ],
  "RELIANCE": [
@@ -404,12 +378,6 @@
   }
  ],
  "IDEA": [
-  {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-12-02T17:38+05:30",
-   "headline": "Nomura upgrades Vodafone Idea, citing tariff and fundraising triggers"
-  },
   {
    "score": 0.2,
    "importance": 0.5,
