@@ -567,6 +567,12 @@
    "importance": 1.0,
    "asof": "2026-12-10T08:36+05:30",
    "headline": "Eternal hits 52-week high, up 6% on quick-commerce competitive shift"
+  },
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-10T15:36+05:30",
+   "headline": "Eternal touches record high, extending a four-session rise"
   }
  ],
  "POWERGRID": [
@@ -591,6 +597,14 @@
    "importance": 1.0,
    "asof": "2026-12-10T09:36+05:30",
    "headline": "Sammaan Capital jumps up to 13% on volumes far above recent average"
+  }
+ ],
+ "NAUKRI": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-10T15:36+05:30",
+   "headline": "Info Edge jumps about 7% intraday on heavy volumes"
   }
  ]
 }
