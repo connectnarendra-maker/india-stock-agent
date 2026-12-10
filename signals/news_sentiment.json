@@ -111,12 +111,6 @@
   {
    "score": 0.2,
    "importance": 0.5,
-   "asof": "2026-12-03T10:37+05:30",
-   "headline": "HDFC Bank among early Sensex gainers on Thursday"
-  },
-  {
-   "score": 0.2,
-   "importance": 0.5,
    "asof": "2026-12-03T15:37+05:30",
    "headline": "HDFC Bank among early gainers as Sensex opens higher Thursday"
   },
@@ -192,12 +186,6 @@
   }
  ],
  "BHARTIARTL": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-03T10:37+05:30",
-   "headline": "Bharti Airtel among early Sensex laggards on Thursday"
-  },
   {
    "score": -0.2,
    "importance": 0.5,
