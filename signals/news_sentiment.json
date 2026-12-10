@@ -77,12 +77,6 @@
  ],
  "TCS": [
   {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-03T06:37+05:30",
-   "headline": "TCS among top Nifty losers as IT index drops 2.2%"
-  },
-  {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-04T10:36+05:30",
@@ -114,12 +108,6 @@
   }
  ],
  "HDFCBANK": [
-  {
-   "score": -0.2,
-   "importance": 1.5,
-   "asof": "2026-12-03T06:37+05:30",
-   "headline": "HDFC Bank slips about 2% as new CFO Puneet Sharma takes over"
-  },
   {
    "score": 0.2,
    "importance": 0.5,
@@ -210,12 +198,6 @@
   }
  ],
  "BHARTIARTL": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-03T06:37+05:30",
-   "headline": "Airtel regains spot as India's second most valuable listed company"
-  },
   {
    "score": -0.2,
    "importance": 0.5,
