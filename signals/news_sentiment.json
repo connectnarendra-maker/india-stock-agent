@@ -151,6 +151,12 @@
    "importance": 1.0,
    "asof": "2026-12-11T13:37+05:30",
    "headline": "Major brokers stay positive on Reliance; KG-D6 gas claim back in Supreme Court Dec 11"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-11T14:37+05:30",
+   "headline": "Reliance falls 3.5% on Thursday, fourth straight losing session"
   }
  ],
  "SHRIRAMFIN": [
@@ -191,6 +197,12 @@
    "importance": 0.5,
    "asof": "2026-12-09T12:37+05:30",
    "headline": "Bharti Airtel among stocks weighing on Sensex in Tuesday's session"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-11T14:37+05:30",
+   "headline": "Bharti Airtel among top drags on Sensex in Thursday selloff"
   }
  ],
  "BEL": [
@@ -223,6 +235,12 @@
    "importance": 0.5,
    "asof": "2026-12-09T14:37+05:30",
    "headline": "Bharat Electronics among top Nifty losers on Tuesday"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-11T14:37+05:30",
+   "headline": "BEL gains over 1%, among few Sensex stocks rising on Thursday"
   }
  ],
  "SBIN": [
@@ -259,6 +277,12 @@
    "importance": 0.5,
    "asof": "2026-12-11T10:36+05:30",
    "headline": "Mahindra & Mahindra among Nifty laggards as auto index slips"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-11T14:37+05:30",
+   "headline": "Mahindra & Mahindra rises over 1% in a weak market"
   }
  ],
  "PAYTM": [
@@ -521,6 +545,22 @@
    "importance": 1.0,
    "asof": "2026-12-11T10:36+05:30",
    "headline": "Swiggy jumps nearly 10% on reports Instamart may exit smaller cities"
+  }
+ ],
+ "SAIL": [
+  {
+   "score": -0.4,
+   "importance": 1.5,
+   "asof": "2026-12-11T14:37+05:30",
+   "headline": "SAIL slides up to 5.8% as government launches discounted OFS"
+  }
+ ],
+ "VEDL": [
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-11T14:37+05:30",
+   "headline": "Vedanta among early Nifty losers as metal stocks slip"
   }
  ]
 }
