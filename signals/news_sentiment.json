@@ -103,12 +103,6 @@
  ],
  "HDFCBANK": [
   {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-04T11:37+05:30",
-   "headline": "HDFC Bank rises about 1.5% as lenders rally after RBI rate hike"
-  },
-  {
    "score": 0.2,
    "importance": 1.0,
    "asof": "2026-12-04T13:37+05:30",
@@ -125,6 +119,12 @@
    "importance": 0.5,
    "asof": "2026-12-09T15:36+05:30",
    "headline": "HDFC Bank among early Sensex laggards on Wednesday"
+  },
+  {
+   "score": -0.1,
+   "importance": 0.5,
+   "asof": "2026-12-11T11:37+05:30",
+   "headline": "HDFC Bank slips 0.5%, the largest drag on Nifty on 9 December"
   }
  ],
  "RELIANCE": [
