@@ -73,12 +73,6 @@
   {
    "score": 0.3,
    "importance": 0.5,
-   "asof": "2026-12-04T10:36+05:30",
-   "headline": "TCS gains about 2.2% early as IT stocks lead Friday's Nifty gainers"
-  },
-  {
-   "score": 0.3,
-   "importance": 0.5,
    "asof": "2026-12-04T17:37+05:30",
    "headline": "TCS rises about 1.8% as IT index leads gains"
   },
@@ -99,15 +93,15 @@
    "importance": 1.0,
    "asof": "2026-12-09T06:38+05:30",
    "headline": "TCS named first integrator for Mistral's crash-simulation AI model"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-11T10:36+05:30",
+   "headline": "IT stocks including TCS lead Wednesday's market gains on renewed buying"
   }
  ],
  "HDFCBANK": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-04T10:36+05:30",
-   "headline": "HDFC Bank down about 1% early, among top Nifty losers before RBI decision"
-  },
   {
    "score": 0.3,
    "importance": 1.0,
@@ -259,6 +253,12 @@
    "importance": 0.5,
    "asof": "2026-12-09T06:38+05:30",
    "headline": "M&M up 1-2% as Nifty Auto gained about 2% on Tuesday"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-11T10:36+05:30",
+   "headline": "Mahindra & Mahindra among Nifty laggards as auto index slips"
   }
  ],
  "PAYTM": [
@@ -289,14 +289,6 @@
    "importance": 1.5,
    "asof": "2026-12-08T17:36+05:30",
    "headline": "Fortis to buy 99.2% of Gleneagles Healthcare India for about $235 million"
-  }
- ],
- "IDFCFIRSTB": [
-  {
-   "score": 0.0,
-   "importance": 1.5,
-   "asof": "2026-12-04T10:36+05:30",
-   "headline": "IDFC First Bank plans Rs 7,500 crore fundraise at Rs 84.09 per share"
   }
  ],
  "AXISBANK": [
@@ -499,6 +491,12 @@
    "importance": 1.0,
    "asof": "2026-12-10T15:36+05:30",
    "headline": "Eternal touches record high, extending a four-session rise"
+  },
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-11T10:36+05:30",
+   "headline": "Eternal hits 52-week high on hopes of easing quick-commerce competition"
   }
  ],
  "POWERGRID": [
@@ -531,6 +529,14 @@
    "importance": 1.0,
    "asof": "2026-12-10T15:36+05:30",
    "headline": "Info Edge jumps about 7% intraday on heavy volumes"
+  }
+ ],
+ "SWIGGY": [
+  {
+   "score": 0.4,
+   "importance": 1.0,
+   "asof": "2026-12-11T10:36+05:30",
+   "headline": "Swiggy jumps nearly 10% on reports Instamart may exit smaller cities"
   }
  ]
 }
