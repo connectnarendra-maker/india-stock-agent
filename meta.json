@@ -1,0 +1,18 @@
+{
+ "run_at_ist": "2026-12-11T21:15+05:30",
+ "failures": {},
+ "notes": [],
+ "universe_source": "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
+ "latest_missing": 1,
+ "fundamentals_missing": 0,
+ "refreshed": {
+  "prices_hist": "2026-12-11T21:15:37.062290+05:30",
+  "latest": "2026-12-11T21:15:37.062290+05:30",
+  "fundamentals": "2026-12-11T21:15:37.062290+05:30"
+ },
+ "universe_count": 503,
+ "indices": {
+  "NIFTY50": "^NSEI",
+  "NIFTY500": "^CRSLDX"
+ }
+}
