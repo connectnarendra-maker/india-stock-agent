@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-04T17:37+05:30",
-   "headline": "Tata Steel among Friday's Sensex laggards"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-08T11:36+05:30",
@@ -45,12 +39,6 @@
  ],
  "ICICIBANK": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-04T17:37+05:30",
-   "headline": "ICICI Bank gains about 1.2% as private banks rise after policy"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-08T11:36+05:30",
@@ -70,12 +58,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-04T17:37+05:30",
-   "headline": "TCS rises about 1.8% as IT index leads gains"
-  },
   {
    "score": 0.3,
    "importance": 0.5,
@@ -108,12 +90,6 @@
   }
  ],
  "HDFCBANK": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-04T17:37+05:30",
-   "headline": "HDFC Bank among Sensex laggards despite broader bank rally"
-  },
   {
    "score": -0.1,
    "importance": 0.5,
@@ -157,15 +133,15 @@
    "importance": 1.0,
    "asof": "2026-12-11T14:37+05:30",
    "headline": "Reliance falls 3.5% on Thursday, fourth straight losing session"
+  },
+  {
+   "score": 0.2,
+   "importance": 1.0,
+   "asof": "2026-12-11T17:37+05:30",
+   "headline": "Reliance, Repsol and ONGC Videsh reportedly near joint Venezuela oil deal"
   }
  ],
  "SHRIRAMFIN": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-04T17:37+05:30",
-   "headline": "Shriram Finance slips about 1.4% as financials lag"
-  },
   {
    "score": 0.3,
    "importance": 0.5,
@@ -296,12 +272,6 @@
  "IDEA": [
   {
    "score": 0.1,
-   "importance": 0.5,
-   "asof": "2026-12-04T17:37+05:30",
-   "headline": "Vodafone Idea edges up 0.3% on heavy volume"
-  },
-  {
-   "score": 0.1,
    "importance": 1.0,
    "asof": "2026-12-09T06:38+05:30",
    "headline": "DoT extends Vodafone Idea spectrum assignment in four circles by three months"
@@ -321,14 +291,6 @@
    "importance": 0.5,
    "asof": "2026-12-07T15:37+05:30",
    "headline": "Kotak Mahindra Bank among Nifty's top losers at midday, down 1.7%"
-  }
- ],
- "YESBANK": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-04T17:37+05:30",
-   "headline": "Yes Bank up about 1.2% among most-traded stocks"
   }
  ],
  "OLAELEC": [
