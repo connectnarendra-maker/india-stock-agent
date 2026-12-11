@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.2,
-   "importance": 1.5,
-   "asof": "2026-12-03T17:38+05:30",
-   "headline": "Tata Steel scraps asset-sale pacts with APL Apollo, keeps 26% stake purchase"
-  },
-  {
    "score": -0.2,
    "importance": 0.5,
    "asof": "2026-12-04T17:37+05:30",
@@ -151,6 +145,12 @@
    "importance": 0.5,
    "asof": "2026-12-09T15:36+05:30",
    "headline": "Reliance trades lower in early Wednesday session"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-11T06:36+05:30",
+   "headline": "Reliance extends slide for third session, down about 8% in December"
   }
  ],
  "SHRIRAMFIN": [
@@ -174,12 +174,6 @@
   }
  ],
  "BHARTIARTL": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-03T17:38+05:30",
-   "headline": "Airtel loses 24 lakh active users in October amid elevated churn"
-  },
   {
    "score": -0.2,
    "importance": 0.5,
@@ -232,12 +226,6 @@
   }
  ],
  "SBIN": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-03T17:38+05:30",
-   "headline": "SBI falls 1.5%, among top Nifty losers as PSU bank index slides"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
@@ -294,12 +282,6 @@
   }
  ],
  "IDEA": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-03T17:38+05:30",
-   "headline": "Vodafone Idea adds active subscribers for first time in ten months"
-  },
   {
    "score": 0.1,
    "importance": 0.5,
