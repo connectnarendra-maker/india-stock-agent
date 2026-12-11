@@ -317,24 +317,10 @@
  ],
  "KOTAKBANK": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-04T15:36+05:30",
-   "headline": "Kotak Mahindra Bank up about 2% as lenders rally after RBI hike"
-  },
-  {
    "score": -0.3,
    "importance": 0.5,
    "asof": "2026-12-07T15:37+05:30",
    "headline": "Kotak Mahindra Bank among Nifty's top losers at midday, down 1.7%"
-  }
- ],
- "BANKINDIA": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-04T15:36+05:30",
-   "headline": "Bank of India gains about 3.6% as PSU banks rise after RBI decision"
   }
  ],
  "YESBANK": [
