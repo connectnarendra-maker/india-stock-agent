@@ -145,6 +145,12 @@
    "importance": 1.0,
    "asof": "2026-12-14T07:36+05:30",
    "headline": "Reliance among the week's biggest Nifty decliners, down about 4.2%"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-14T12:37+05:30",
+   "headline": "Reliance leads Sensex gainers at Monday open, up nearly 1.8%"
   }
  ],
  "SHRIRAMFIN": [
@@ -231,6 +237,12 @@
    "importance": 0.5,
    "asof": "2026-12-08T17:36+05:30",
    "headline": "SBI slips 0.6% as banking stocks weigh on the market"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-14T12:37+05:30",
+   "headline": "SBI among top early Nifty losers as PSU bank index slides about 2%"
   }
  ],
  "MCX": [
