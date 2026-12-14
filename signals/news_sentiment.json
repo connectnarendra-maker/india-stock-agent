@@ -165,12 +165,6 @@
   {
    "score": -0.2,
    "importance": 0.5,
-   "asof": "2026-12-07T15:37+05:30",
-   "headline": "Bharti Airtel among early Sensex laggards, down about 1.1%"
-  },
-  {
-   "score": -0.2,
-   "importance": 0.5,
    "asof": "2026-12-08T16:36+05:30",
    "headline": "Bharti Airtel among top drags on Nifty Tuesday"
   },
@@ -249,12 +243,6 @@
  ],
  "M&M": [
   {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-07T15:37+05:30",
-   "headline": "M&M trades about 1.3% lower in early Monday session"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-09T06:38+05:30",
@@ -295,38 +283,6 @@
    "importance": 1.5,
    "asof": "2026-12-08T17:36+05:30",
    "headline": "Fortis to buy 99.2% of Gleneagles Healthcare India for about $235 million"
-  }
- ],
- "KOTAKBANK": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-07T15:37+05:30",
-   "headline": "Kotak Mahindra Bank among Nifty's top losers at midday, down 1.7%"
-  }
- ],
- "ADANIPORTS": [
-  {
-   "score": 0.3,
-   "importance": 1.5,
-   "asof": "2026-12-07T15:37+05:30",
-   "headline": "Adani Ports acquires Karanja Terminal for about ₹682 crore"
-  }
- ],
- "ZYDUSLIFE": [
-  {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-12-07T15:37+05:30",
-   "headline": "Zydus clears USFDA inspection with zero observations"
-  }
- ],
- "IOC": [
-  {
-   "score": 0.2,
-   "importance": 1.0,
-   "asof": "2026-12-07T15:37+05:30",
-   "headline": "Indian Oil board approves projects worth about ₹16,649 crore"
   }
  ],
  "BHARATFORG": [
