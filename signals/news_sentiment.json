@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-08T16:36+05:30",
-   "headline": "Tata Steel among Nifty top gainers, up about 1.7% Tuesday"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-08T17:36+05:30",
@@ -32,12 +26,6 @@
   }
  ],
  "ICICIBANK": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-08T16:36+05:30",
-   "headline": "ICICI Bank was the largest positive contributor to Nifty Tuesday"
-  },
   {
    "score": 0.2,
    "importance": 0.5,
@@ -80,12 +68,6 @@
   }
  ],
  "RELIANCE": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-08T16:36+05:30",
-   "headline": "Reliance was the biggest drag on Nifty in Tuesday's session"
-  },
   {
    "score": -0.1,
    "importance": 0.5,
@@ -141,12 +123,6 @@
   {
    "score": -0.2,
    "importance": 0.5,
-   "asof": "2026-12-08T16:36+05:30",
-   "headline": "Bharti Airtel among top drags on Nifty Tuesday"
-  },
-  {
-   "score": -0.2,
-   "importance": 0.5,
    "asof": "2026-12-09T12:37+05:30",
    "headline": "Bharti Airtel among stocks weighing on Sensex in Tuesday's session"
   },
@@ -158,12 +134,6 @@
   }
  ],
  "BEL": [
-  {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-12-08T16:36+05:30",
-   "headline": "Bharat Electronics was Nifty's biggest loser Tuesday, down about 3%"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
@@ -273,14 +243,6 @@
    "importance": 1.5,
    "asof": "2026-12-09T12:37+05:30",
    "headline": "GQG Partners sells about 2.9% of Adani Power in block deals"
-  }
- ],
- "BAJFINANCE": [
-  {
-   "score": 0.5,
-   "importance": 1.5,
-   "asof": "2026-12-08T16:36+05:30",
-   "headline": "Bajaj Finance raises FY27 AUM and profit growth guidance"
   }
  ],
  "GODREJPROP": [
