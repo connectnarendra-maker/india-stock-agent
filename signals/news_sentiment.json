@@ -225,6 +225,12 @@
    "importance": 0.5,
    "asof": "2026-12-14T12:37+05:30",
    "headline": "SBI among top early Nifty losers as PSU bank index slides about 2%"
+  },
+  {
+   "score": -0.35,
+   "importance": 1.5,
+   "asof": "2026-12-15T07:36+05:30",
+   "headline": "PSU bank stocks fall after Supreme Court pension revision order"
   }
  ],
  "MCX": [
@@ -269,6 +275,12 @@
    "importance": 1.0,
    "asof": "2026-12-09T06:38+05:30",
    "headline": "DoT extends Vodafone Idea spectrum assignment in four circles by three months"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-15T07:36+05:30",
+   "headline": "Vodafone Idea slips after disclosing GST penalty over FY21 input credit"
   }
  ],
  "FORTIS": [
