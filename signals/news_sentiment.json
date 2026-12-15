@@ -131,12 +131,6 @@
  ],
  "SHRIRAMFIN": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-08T12:37+05:30",
-   "headline": "Shriram Finance among top Nifty gainers mid-morning, up over 2%"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-09T06:38+05:30",
@@ -164,12 +158,6 @@
   }
  ],
  "BEL": [
-  {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-12-08T12:37+05:30",
-   "headline": "BEL is Nifty's biggest loser at noon, down nearly 3% on heavy volume"
-  },
   {
    "score": -0.4,
    "importance": 1.0,
