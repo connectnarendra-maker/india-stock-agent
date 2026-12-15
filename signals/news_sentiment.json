@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-08T11:36+05:30",
-   "headline": "Tata Steel among Sensex gainers in Tuesday morning trade"
-  },
-  {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-08T16:36+05:30",
@@ -38,12 +32,6 @@
   }
  ],
  "ICICIBANK": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-08T11:36+05:30",
-   "headline": "ICICI Bank among Sensex gainers in Tuesday morning session"
-  },
   {
    "score": 0.2,
    "importance": 0.5,
