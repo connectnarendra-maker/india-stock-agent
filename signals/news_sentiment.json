@@ -269,24 +269,10 @@
  ],
  "ADANIPOWER": [
   {
-   "score": -0.5,
-   "importance": 1.0,
-   "asof": "2026-12-08T14:37+05:30",
-   "headline": "Adani Power falls about 6% on heavy volume by midday"
-  },
-  {
    "score": -0.4,
    "importance": 1.5,
    "asof": "2026-12-09T12:37+05:30",
    "headline": "GQG Partners sells about 2.9% of Adani Power in block deals"
-  }
- ],
- "LGEINDIA": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-08T14:37+05:30",
-   "headline": "LG Electronics India to enter automotive telematics business"
   }
  ],
  "BAJFINANCE": [
