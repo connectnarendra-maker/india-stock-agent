@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-08T17:36+05:30",
-   "headline": "Tata Steel among leading Nifty gainers as metals advance"
-  },
-  {
    "score": 0.0,
    "importance": 1.0,
    "asof": "2026-12-09T10:38+05:30",
@@ -135,12 +129,6 @@
  ],
  "BEL": [
   {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-08T17:36+05:30",
-   "headline": "Bharat Electronics was the top Nifty loser on Tuesday, down about 3%"
-  },
-  {
    "score": -0.4,
    "importance": 1.5,
    "asof": "2026-12-09T10:38+05:30",
@@ -160,12 +148,6 @@
   }
  ],
  "SBIN": [
-  {
-   "score": -0.1,
-   "importance": 0.5,
-   "asof": "2026-12-08T17:36+05:30",
-   "headline": "SBI slips 0.6% as banking stocks weigh on the market"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
@@ -229,28 +211,12 @@
    "headline": "Vodafone Idea slips after disclosing GST penalty over FY21 input credit"
   }
  ],
- "FORTIS": [
-  {
-   "score": 0.3,
-   "importance": 1.5,
-   "asof": "2026-12-08T17:36+05:30",
-   "headline": "Fortis to buy 99.2% of Gleneagles Healthcare India for about $235 million"
-  }
- ],
  "ADANIPOWER": [
   {
    "score": -0.4,
    "importance": 1.5,
    "asof": "2026-12-09T12:37+05:30",
    "headline": "GQG Partners sells about 2.9% of Adani Power in block deals"
-  }
- ],
- "GODREJPROP": [
-  {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-12-08T17:36+05:30",
-   "headline": "Godrej Properties gains 4.6% on record sales at new Mumbai project"
   }
  ],
  "DLF": [
