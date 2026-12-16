@@ -17,6 +17,12 @@
    "importance": 0.5,
    "asof": "2026-12-11T13:37+05:30",
    "headline": "Tata Steel among top Nifty losers on Dec 9, down about 1.1%"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Tata Steel gains about 1.4% as metal stocks lead early trade"
   }
  ],
  "TCS": [
@@ -31,6 +37,18 @@
    "importance": 0.5,
    "asof": "2026-12-11T13:37+05:30",
    "headline": "TCS rose about 1% Dec 9 as IT stocks outperformed"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "TCS among Nifty laggards as IT shares fall in morning trade"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Mutual funds added about Rs 3,720 crore of TCS in November"
   }
  ],
  "HDFCBANK": [
@@ -45,6 +63,18 @@
    "importance": 0.5,
    "asof": "2026-12-11T11:37+05:30",
    "headline": "HDFC Bank slips 0.5%, the largest drag on Nifty on 9 December"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Mutual funds net sold about Rs 7,540 crore of HDFC Bank in November"
+  },
+  {
+   "score": 0.1,
+   "importance": 1.0,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "HDFC Bank names three new independent directors including ex-World Bank CFO"
   }
  ],
  "RELIANCE": [
@@ -89,6 +119,12 @@
    "importance": 0.5,
    "asof": "2026-12-14T12:37+05:30",
    "headline": "Reliance leads Sensex gainers at Monday open, up nearly 1.8%"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Reliance tops mutual fund net buying list for November"
   }
  ],
  "BHARTIARTL": [
@@ -103,6 +139,12 @@
    "importance": 0.5,
    "asof": "2026-12-11T14:37+05:30",
    "headline": "Bharti Airtel among top drags on Sensex in Thursday selloff"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Mutual funds net sold Bharti Airtel shares worth about Rs 5,660 crore in November"
   }
  ],
  "BEL": [
@@ -137,6 +179,12 @@
    "importance": 1.5,
    "asof": "2026-12-15T07:36+05:30",
    "headline": "PSU bank stocks fall after Supreme Court pension revision order"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Mutual funds cut SBI holding by about Rs 5,540 crore in November"
   }
  ],
  "MCX": [
@@ -191,6 +239,12 @@
    "importance": 1.0,
    "asof": "2026-12-09T10:38+05:30",
    "headline": "Vedanta Aluminium Metal adds three new aluminium billet variants"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Vedanta Aluminium Metal among top early Nifty gainers on Wednesday"
   }
  ],
  "NAVINFLUOR": [
@@ -299,6 +353,14 @@
    "importance": 0.5,
    "asof": "2026-12-11T14:37+05:30",
    "headline": "Vedanta among early Nifty losers as metal stocks slip"
+  }
+ ],
+ "ICICIBANK": [
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T10:37+05:30",
+   "headline": "Mutual funds trimmed ICICI Bank stake by about Rs 6,970 crore in November"
   }
  ]
 }
