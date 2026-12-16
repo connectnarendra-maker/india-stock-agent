@@ -11,6 +11,12 @@
    "importance": 0.5,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Tata Steel gains about 1.4% as metal stocks lead early trade"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-16T16:37+05:30",
+   "headline": "Tata Steel gains over 1% as metals hold up"
   }
  ],
  "TCS": [
@@ -37,6 +43,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Mutual funds added about Rs 3,720 crore of TCS in November"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-16T16:37+05:30",
+   "headline": "TCS down about 2.5% as IT stocks extend losses"
   }
  ],
  "HDFCBANK": [
@@ -57,6 +69,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "HDFC Bank names three new independent directors including ex-World Bank CFO"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-16T16:37+05:30",
+   "headline": "HDFC Bank closes slightly higher despite weak market"
   }
  ],
  "RELIANCE": [
@@ -101,6 +119,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Reliance tops mutual fund net buying list for November"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T16:37+05:30",
+   "headline": "Reliance falls nearly 2.5% as oil and gas stocks weaken"
   }
  ],
  "BHARTIARTL": [
@@ -143,6 +167,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Mutual funds cut SBI holding by about Rs 5,540 crore in November"
+  },
+  {
+   "score": -0.5,
+   "importance": 1.0,
+   "asof": "2026-12-16T16:37+05:30",
+   "headline": "SBI drops about 4% as PSU bank index slumps"
   }
  ],
  "M&M": [
@@ -257,6 +287,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Mutual funds trimmed ICICI Bank stake by about Rs 6,970 crore in November"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-16T16:37+05:30",
+   "headline": "ICICI Bank slides about 2% in broad banking selloff"
   }
  ],
  "MAHABANK": [
