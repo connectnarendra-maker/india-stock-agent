@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.0,
-   "importance": 1.0,
-   "asof": "2026-12-09T10:38+05:30",
-   "headline": "Tata Steel's APL Apollo open offer set for 15-29 January 2027"
-  },
-  {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-09T14:37+05:30",
@@ -149,12 +143,6 @@
  ],
  "BEL": [
   {
-   "score": -0.4,
-   "importance": 1.5,
-   "asof": "2026-12-09T10:38+05:30",
-   "headline": "BEL slid about 4% after its consortium reportedly lost the AMCA fighter bid"
-  },
-  {
    "score": -0.3,
    "importance": 0.5,
    "asof": "2026-12-09T14:37+05:30",
@@ -209,14 +197,6 @@
    "headline": "Mahindra & Mahindra rises over 1% in a weak market"
   }
  ],
- "PAYTM": [
-  {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-12-09T11:36+05:30",
-   "headline": "Paytm slips about 3% after large discounted block deal"
-  }
- ],
  "IDEA": [
   {
    "score": -0.3,
@@ -235,40 +215,10 @@
  ],
  "VAML": [
   {
-   "score": 0.2,
-   "importance": 1.0,
-   "asof": "2026-12-09T10:38+05:30",
-   "headline": "Vedanta Aluminium Metal adds three new aluminium billet variants"
-  },
-  {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Vedanta Aluminium Metal among top early Nifty gainers on Wednesday"
-  }
- ],
- "NAVINFLUOR": [
-  {
-   "score": 0.2,
-   "importance": 1.0,
-   "asof": "2026-12-09T10:38+05:30",
-   "headline": "Navin Fluorine board to weigh a stock split on 11 December"
-  }
- ],
- "TRIDENT": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-09T11:36+05:30",
-   "headline": "Trident rises about 4% after receiving US patent for fitted-sheet technology"
-  }
- ],
- "HUDCO": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-09T11:36+05:30",
-   "headline": "HUDCO gains nearly 3% on reported ₹5,000 crore Dharavi project financing"
   }
  ],
  "TITAN": [
@@ -361,6 +311,14 @@
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Mutual funds trimmed ICICI Bank stake by about Rs 6,970 crore in November"
+  }
+ ],
+ "MAHABANK": [
+  {
+   "score": -0.7,
+   "importance": 1.5,
+   "asof": "2026-12-16T11:36+05:30",
+   "headline": "Bank of Maharashtra drops over 10% after state drought relief write-off"
   }
  ]
 }
