@@ -125,12 +125,6 @@
   {
    "score": -0.2,
    "importance": 0.5,
-   "asof": "2026-12-09T12:37+05:30",
-   "headline": "Bharti Airtel among stocks weighing on Sensex in Tuesday's session"
-  },
-  {
-   "score": -0.2,
-   "importance": 0.5,
    "asof": "2026-12-11T14:37+05:30",
    "headline": "Bharti Airtel among top drags on Sensex in Thursday selloff"
   },
@@ -175,14 +169,6 @@
    "headline": "Mutual funds cut SBI holding by about Rs 5,540 crore in November"
   }
  ],
- "MCX": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-09T13:36+05:30",
-   "headline": "MCX shares nearly double in a year as options turnover and profit surge"
-  }
- ],
  "M&M": [
   {
    "score": -0.2,
@@ -205,28 +191,12 @@
    "headline": "Vodafone Idea slips after disclosing GST penalty over FY21 input credit"
   }
  ],
- "ADANIPOWER": [
-  {
-   "score": -0.4,
-   "importance": 1.5,
-   "asof": "2026-12-09T12:37+05:30",
-   "headline": "GQG Partners sells about 2.9% of Adani Power in block deals"
-  }
- ],
  "VAML": [
   {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Vedanta Aluminium Metal among top early Nifty gainers on Wednesday"
-  }
- ],
- "TITAN": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-09T12:37+05:30",
-   "headline": "Titan leads Nifty gainers as consumer durables index climbs"
   }
  ],
  "ETERNAL": [
