@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-09T14:37+05:30",
-   "headline": "Tata Steel among top Nifty gainers in Tuesday's session"
-  },
-  {
    "score": -0.2,
    "importance": 0.5,
    "asof": "2026-12-11T13:37+05:30",
@@ -49,12 +43,6 @@
   {
    "score": -0.1,
    "importance": 0.5,
-   "asof": "2026-12-09T15:36+05:30",
-   "headline": "HDFC Bank among early Sensex laggards on Wednesday"
-  },
-  {
-   "score": -0.1,
-   "importance": 0.5,
    "asof": "2026-12-11T11:37+05:30",
    "headline": "HDFC Bank slips 0.5%, the largest drag on Nifty on 9 December"
   },
@@ -72,12 +60,6 @@
   }
  ],
  "RELIANCE": [
-  {
-   "score": -0.1,
-   "importance": 0.5,
-   "asof": "2026-12-09T15:36+05:30",
-   "headline": "Reliance trades lower in early Wednesday session"
-  },
   {
    "score": -0.4,
    "importance": 1.0,
@@ -136,12 +118,6 @@
   }
  ],
  "BEL": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-09T14:37+05:30",
-   "headline": "Bharat Electronics among top Nifty losers on Tuesday"
-  },
   {
    "score": 0.2,
    "importance": 0.5,
