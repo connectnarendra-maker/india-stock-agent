@@ -207,12 +207,6 @@
  ],
  "ETERNAL": [
   {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-12-10T08:36+05:30",
-   "headline": "Eternal hits 52-week high, up 6% on quick-commerce competitive shift"
-  },
-  {
    "score": 0.4,
    "importance": 1.0,
    "asof": "2026-12-10T15:36+05:30",
@@ -223,22 +217,6 @@
    "importance": 1.0,
    "asof": "2026-12-11T10:36+05:30",
    "headline": "Eternal hits 52-week high on hopes of easing quick-commerce competition"
-  }
- ],
- "POWERGRID": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-10T08:36+05:30",
-   "headline": "Power Grid gains 2.4% after board panel clears Rs 374 crore OPGW project"
-  }
- ],
- "INFY": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-10T08:36+05:30",
-   "headline": "Infosys rises about 2% on AI-led transformation deal with Titan Group"
   }
  ],
  "SAMMAANCAP": [
