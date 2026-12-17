@@ -147,6 +147,12 @@
    "importance": 0.5,
    "asof": "2026-12-11T14:37+05:30",
    "headline": "BEL gains over 1%, among few Sensex stocks rising on Thursday"
+  },
+  {
+   "score": 0.15,
+   "importance": 0.5,
+   "asof": "2026-12-17T10:36+05:30",
+   "headline": "Bharat Electronics among early Nifty gainers on Thursday"
   }
  ],
  "SBIN": [
@@ -263,6 +269,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T16:37+05:30",
    "headline": "ICICI Bank slides about 2% in broad banking selloff"
+  },
+  {
+   "score": 0.15,
+   "importance": 0.5,
+   "asof": "2026-12-17T10:36+05:30",
+   "headline": "ICICI Bank edges up in weak market Thursday morning"
   }
  ],
  "MAHABANK": [
@@ -271,6 +283,14 @@
    "importance": 1.5,
    "asof": "2026-12-16T11:36+05:30",
    "headline": "Bank of Maharashtra drops over 10% after state drought relief write-off"
+  }
+ ],
+ "SHRIRAMFIN": [
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-17T10:36+05:30",
+   "headline": "Shriram Finance among early Nifty losers, down about 1.7%"
   }
  ]
 }
