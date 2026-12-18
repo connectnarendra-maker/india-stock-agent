@@ -23,12 +23,6 @@
   {
    "score": 0.2,
    "importance": 0.5,
-   "asof": "2026-12-11T10:36+05:30",
-   "headline": "IT stocks including TCS lead Wednesday's market gains on renewed buying"
-  },
-  {
-   "score": 0.2,
-   "importance": 0.5,
    "asof": "2026-12-11T13:37+05:30",
    "headline": "TCS rose about 1% Dec 9 as IT stocks outperformed"
   },
@@ -183,12 +177,6 @@
  ],
  "M&M": [
   {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-11T10:36+05:30",
-   "headline": "Mahindra & Mahindra among Nifty laggards as auto index slips"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-11T14:37+05:30",
@@ -209,22 +197,6 @@
    "importance": 0.5,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Vedanta Aluminium Metal among top early Nifty gainers on Wednesday"
-  }
- ],
- "ETERNAL": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-11T10:36+05:30",
-   "headline": "Eternal hits 52-week high on hopes of easing quick-commerce competition"
-  }
- ],
- "SWIGGY": [
-  {
-   "score": 0.4,
-   "importance": 1.0,
-   "asof": "2026-12-11T10:36+05:30",
-   "headline": "Swiggy jumps nearly 10% on reports Instamart may exit smaller cities"
   }
  ],
  "SAIL": [
