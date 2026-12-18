@@ -189,6 +189,12 @@
    "importance": 1.0,
    "asof": "2026-12-15T07:36+05:30",
    "headline": "Vodafone Idea slips after disclosing GST penalty over FY21 input credit"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-18T13:36+05:30",
+   "headline": "Vodafone Idea gets GST demand over FY23 input tax credit"
   }
  ],
  "VAML": [
@@ -285,6 +291,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T12:36+05:30",
    "headline": "Premier Energies slumps about 11%, leads Nifty Midcap 100 losers"
+  },
+  {
+   "score": -0.4,
+   "importance": 0.5,
+   "asof": "2026-12-18T13:36+05:30",
+   "headline": "Premier Energies falls about 7% as solar makers slide"
   }
  ],
  "BSE": [
@@ -293,6 +305,30 @@
    "importance": 1.0,
    "asof": "2026-12-18T12:36+05:30",
    "headline": "BSE shares rise about 7%, leading capital market stocks"
+  }
+ ],
+ "YESBANK": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-18T13:36+05:30",
+   "headline": "Yes Bank climbs up to 5% as management reiterates margin outlook"
+  }
+ ],
+ "BBOX": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-18T13:36+05:30",
+   "headline": "Black Box jumps about 10%, among top Nifty 500 gainers"
+  }
+ ],
+ "GRAPHITE": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-18T13:36+05:30",
+   "headline": "Graphite India gains over 7% in morning trade"
   }
  ]
 }
