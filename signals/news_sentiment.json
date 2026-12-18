@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-11T13:37+05:30",
-   "headline": "Tata Steel among top Nifty losers on Dec 9, down about 1.1%"
-  },
-  {
    "score": 0.3,
    "importance": 0.5,
    "asof": "2026-12-16T10:37+05:30",
@@ -20,12 +14,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-11T13:37+05:30",
-   "headline": "TCS rose about 1% Dec 9 as IT stocks outperformed"
-  },
   {
    "score": -0.3,
    "importance": 0.5,
@@ -72,12 +60,6 @@
   }
  ],
  "RELIANCE": [
-  {
-   "score": 0.1,
-   "importance": 1.0,
-   "asof": "2026-12-11T13:37+05:30",
-   "headline": "Major brokers stay positive on Reliance; KG-D6 gas claim back in Supreme Court Dec 11"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
