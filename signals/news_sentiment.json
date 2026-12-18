@@ -61,12 +61,6 @@
  ],
  "RELIANCE": [
   {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-11T14:37+05:30",
-   "headline": "Reliance falls 3.5% on Thursday, fourth straight losing session"
-  },
-  {
    "score": 0.2,
    "importance": 1.0,
    "asof": "2026-12-11T17:37+05:30",
@@ -99,12 +93,6 @@
  ],
  "BHARTIARTL": [
   {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-11T14:37+05:30",
-   "headline": "Bharti Airtel among top drags on Sensex in Thursday selloff"
-  },
-  {
    "score": -0.3,
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
@@ -112,12 +100,6 @@
   }
  ],
  "BEL": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-11T14:37+05:30",
-   "headline": "BEL gains over 1%, among few Sensex stocks rising on Thursday"
-  },
   {
    "score": 0.15,
    "importance": 0.5,
@@ -155,14 +137,12 @@
    "importance": 0.5,
    "asof": "2026-12-18T12:36+05:30",
    "headline": "SBI among top Sensex gainers as PSU bank index rises 2%"
-  }
- ],
- "M&M": [
+  },
   {
    "score": 0.2,
    "importance": 0.5,
-   "asof": "2026-12-11T14:37+05:30",
-   "headline": "Mahindra & Mahindra rises over 1% in a weak market"
+   "asof": "2026-12-18T15:36+05:30",
+   "headline": "SBI among top Nifty gainers in Friday midday trade"
   }
  ],
  "IDEA": [
@@ -185,22 +165,6 @@
    "importance": 0.5,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Vedanta Aluminium Metal among top early Nifty gainers on Wednesday"
-  }
- ],
- "SAIL": [
-  {
-   "score": -0.4,
-   "importance": 1.5,
-   "asof": "2026-12-11T14:37+05:30",
-   "headline": "SAIL slides up to 5.8% as government launches discounted OFS"
-  }
- ],
- "VEDL": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-11T14:37+05:30",
-   "headline": "Vedanta among early Nifty losers as metal stocks slip"
   }
  ],
  "ICICIBANK": [
@@ -303,6 +267,12 @@
    "importance": 0.5,
    "asof": "2026-12-18T13:36+05:30",
    "headline": "Black Box jumps about 10%, among top Nifty 500 gainers"
+  },
+  {
+   "score": 0.7,
+   "importance": 1.5,
+   "asof": "2026-12-18T15:36+05:30",
+   "headline": "Black Box wins about $140 million US hyperscaler data-centre order"
   }
  ],
  "GRAPHITE": [
