@@ -37,6 +37,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T09:37+05:30",
    "headline": "TCS falls about 2.7% amid broad IT sector selling"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "TCS climbs 1.8% as IT index gains"
   }
  ],
  "HDFCBANK": [
@@ -97,6 +103,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Mutual funds net sold Bharti Airtel shares worth about Rs 5,660 crore in November"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "Bharti Airtel slips about 1.75% among top Nifty losers"
   }
  ],
  "BEL": [
@@ -143,6 +155,12 @@
    "importance": 0.5,
    "asof": "2026-12-18T15:36+05:30",
    "headline": "SBI among top Nifty gainers in Friday midday trade"
+  },
+  {
+   "score": 0.5,
+   "importance": 1.0,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "SBI rises 2.7% on reports of higher foreign investment cap for state banks"
   }
  ],
  "IDEA": [
@@ -191,6 +209,12 @@
    "importance": 0.5,
    "asof": "2026-12-18T09:37+05:30",
    "headline": "ICICI Bank among top Nifty gainers in flat session"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "ICICI Bank falls 1.4%, the biggest drag on Nifty Friday"
   }
  ],
  "MAHABANK": [
@@ -213,6 +237,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T09:37+05:30",
    "headline": "Shriram Finance to join Sensex, replacing Trent from 18 Dec"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "Shriram Finance set to join the Sensex from December 21"
   }
  ],
  "HONASA": [
@@ -243,6 +273,12 @@
    "importance": 0.5,
    "asof": "2026-12-18T13:36+05:30",
    "headline": "Premier Energies falls about 7% as solar makers slide"
+  },
+  {
+   "score": -0.6,
+   "importance": 1.5,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "Premier Energies drops over 7% as rooftop solar scheme portal halts applications"
   }
  ],
  "BSE": [
@@ -251,6 +287,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T12:36+05:30",
    "headline": "BSE shares rise about 7%, leading capital market stocks"
+  },
+  {
+   "score": 0.6,
+   "importance": 1.5,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "BSE shares jump over 9% after it revises transaction charges"
   }
  ],
  "YESBANK": [
@@ -259,6 +301,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T13:36+05:30",
    "headline": "Yes Bank climbs up to 5% as management reiterates margin outlook"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "Yes Bank gains about 4.8%, among top midcap gainers"
   }
  ],
  "BBOX": [
@@ -281,6 +329,22 @@
    "importance": 0.5,
    "asof": "2026-12-18T13:36+05:30",
    "headline": "Graphite India gains over 7% in morning trade"
+  }
+ ],
+ "WAAREEENER": [
+  {
+   "score": -0.6,
+   "importance": 1.5,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "Waaree Energies falls over 8% on PM Surya Ghar application pause"
+  }
+ ],
+ "SUNPHARMA": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-18T16:37+05:30",
+   "headline": "Sun Pharma rises about 4.6% as pharma stocks rally"
   }
  ]
 }
