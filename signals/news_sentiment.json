@@ -49,6 +49,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T16:37+05:30",
    "headline": "TCS down about 2.5% as IT stocks extend losses"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-18T09:37+05:30",
+   "headline": "TCS falls about 2.7% amid broad IT sector selling"
   }
  ],
  "HDFCBANK": [
@@ -255,6 +261,12 @@
    "importance": 0.5,
    "asof": "2026-12-17T10:36+05:30",
    "headline": "ICICI Bank edges up in weak market Thursday morning"
+  },
+  {
+   "score": 0.2,
+   "importance": 0.5,
+   "asof": "2026-12-18T09:37+05:30",
+   "headline": "ICICI Bank among top Nifty gainers in flat session"
   }
  ],
  "MAHABANK": [
@@ -271,6 +283,12 @@
    "importance": 0.5,
    "asof": "2026-12-17T10:36+05:30",
    "headline": "Shriram Finance among early Nifty losers, down about 1.7%"
+  },
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-18T09:37+05:30",
+   "headline": "Shriram Finance to join Sensex, replacing Trent from 18 Dec"
   }
  ],
  "HONASA": [
@@ -279,6 +297,14 @@
    "importance": 1.0,
    "asof": "2026-12-17T16:36+05:30",
    "headline": "Early investors reportedly plan 9.9% Honasa stake sale via block deal"
+  }
+ ],
+ "ZYDUSLIFE": [
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-18T09:37+05:30",
+   "headline": "Zydus Lifesciences jumps 6.4% as pharma stocks lead market"
   }
  ]
 }
