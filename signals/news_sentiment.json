@@ -53,12 +53,6 @@
  ],
  "HDFCBANK": [
   {
-   "score": -0.1,
-   "importance": 0.5,
-   "asof": "2026-12-11T11:37+05:30",
-   "headline": "HDFC Bank slips 0.5%, the largest drag on Nifty on 9 December"
-  },
-  {
    "score": -0.3,
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
@@ -173,6 +167,12 @@
    "importance": 1.0,
    "asof": "2026-12-16T16:37+05:30",
    "headline": "SBI drops about 4% as PSU bank index slumps"
+  },
+  {
+   "score": 0.3,
+   "importance": 0.5,
+   "asof": "2026-12-18T12:36+05:30",
+   "headline": "SBI among top Sensex gainers as PSU bank index rises 2%"
   }
  ],
  "M&M": [
@@ -277,6 +277,22 @@
    "importance": 0.5,
    "asof": "2026-12-18T09:37+05:30",
    "headline": "Zydus Lifesciences jumps 6.4% as pharma stocks lead market"
+  }
+ ],
+ "PREMIERENE": [
+  {
+   "score": -0.6,
+   "importance": 1.0,
+   "asof": "2026-12-18T12:36+05:30",
+   "headline": "Premier Energies slumps about 11%, leads Nifty Midcap 100 losers"
+  }
+ ],
+ "BSE": [
+  {
+   "score": 0.5,
+   "importance": 1.0,
+   "asof": "2026-12-18T12:36+05:30",
+   "headline": "BSE shares rise about 7%, leading capital market stocks"
   }
  ]
 }
