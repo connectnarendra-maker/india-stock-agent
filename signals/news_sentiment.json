@@ -68,12 +68,6 @@
  "RELIANCE": [
   {
    "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-14T12:37+05:30",
-   "headline": "Reliance leads Sensex gainers at Monday open, up nearly 1.8%"
-  },
-  {
-   "score": 0.3,
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
    "headline": "Reliance tops mutual fund net buying list for November"
@@ -114,12 +108,6 @@
   }
  ],
  "SBIN": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-14T12:37+05:30",
-   "headline": "SBI among top early Nifty losers as PSU bank index slides about 2%"
-  },
   {
    "score": -0.35,
    "importance": 1.5,
@@ -447,6 +435,22 @@
    "importance": 1.0,
    "asof": "2026-12-21T11:36+05:30",
    "headline": "LG Electronics India among leading midcap losers on Monday"
+  }
+ ],
+ "CGCL": [
+  {
+   "score": -0.1,
+   "importance": 1.5,
+   "asof": "2026-12-21T13:37+05:30",
+   "headline": "Capri Global raises Rs 3,500 crore through its second QIP"
+  }
+ ],
+ "NH": [
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-21T13:37+05:30",
+   "headline": "Narayana Hrudayalaya slides nearly 8% in early trade without stated trigger"
   }
  ]
 }
