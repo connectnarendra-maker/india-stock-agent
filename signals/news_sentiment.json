@@ -223,6 +223,12 @@
    "importance": 1.0,
    "asof": "2026-12-21T09:37+05:30",
    "headline": "Bank of Maharashtra reports cyber incident, says impact not material"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-21T11:36+05:30",
+   "headline": "Bank of Maharashtra among leading PSU bank decliners"
   }
  ],
  "SHRIRAMFIN": [
@@ -393,6 +399,54 @@
    "importance": 1.0,
    "asof": "2026-12-21T09:37+05:30",
    "headline": "IndiGo board approves deals for over 1,000 LEAP engines and MRO unit"
+  }
+ ],
+ "HAL": [
+  {
+   "score": 0.7,
+   "importance": 1.5,
+   "asof": "2026-12-21T11:36+05:30",
+   "headline": "HAL climbs over 7% to record high on Tejas Mk1A clearance reports"
+  }
+ ],
+ "ADANIENT": [
+  {
+   "score": -0.6,
+   "importance": 1.5,
+   "asof": "2026-12-21T11:36+05:30",
+   "headline": "Adani Enterprises drops about 9% in early trade"
+  }
+ ],
+ "BANKINDIA": [
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-21T11:36+05:30",
+   "headline": "Bank of India among top PSU bank losers as sector index slides"
+  }
+ ],
+ "PNB": [
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-21T11:36+05:30",
+   "headline": "PNB among top losers as PSU bank index falls about 2%"
+  }
+ ],
+ "KALYANKJIL": [
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-21T11:36+05:30",
+   "headline": "Kalyan Jewellers among top Nifty Midcap 100 losers"
+  }
+ ],
+ "LGEINDIA": [
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-21T11:36+05:30",
+   "headline": "LG Electronics India among leading midcap losers on Monday"
   }
  ]
 }
