@@ -109,12 +109,6 @@
  ],
  "SBIN": [
   {
-   "score": -0.35,
-   "importance": 1.5,
-   "asof": "2026-12-15T07:36+05:30",
-   "headline": "PSU bank stocks fall after Supreme Court pension revision order"
-  },
-  {
    "score": -0.3,
    "importance": 1.0,
    "asof": "2026-12-16T10:37+05:30",
@@ -152,12 +146,6 @@
   }
  ],
  "IDEA": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-15T07:36+05:30",
-   "headline": "Vodafone Idea slips after disclosing GST penalty over FY21 input credit"
-  },
   {
    "score": -0.2,
    "importance": 0.5,
