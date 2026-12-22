@@ -143,6 +143,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
    "headline": "SBI rises 2.7% on reports of higher foreign investment cap for state banks"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.0,
+   "asof": "2026-12-22T06:37+05:30",
+   "headline": "SBI falls about 2.8% amid PSU bank sell-off"
   }
  ],
  "IDEA": [
@@ -157,6 +163,12 @@
    "importance": 0.5,
    "asof": "2026-12-18T13:36+05:30",
    "headline": "Vodafone Idea gets GST demand over FY23 input tax credit"
+  },
+  {
+   "score": -0.1,
+   "importance": 0.5,
+   "asof": "2026-12-22T06:37+05:30",
+   "headline": "Vodafone Idea gets small GST penalty order over FY23 input credit"
   }
  ],
  "VAML": [
@@ -457,6 +469,30 @@
    "importance": 0.5,
    "asof": "2026-12-21T13:37+05:30",
    "headline": "Narayana Hrudayalaya slides nearly 8% in early trade without stated trigger"
+  }
+ ],
+ "VOGL": [
+  {
+   "score": -0.6,
+   "importance": 1.5,
+   "asof": "2026-12-22T06:37+05:30",
+   "headline": "Vedanta Oil and Gas drops nearly 8% after Rajasthan legal setback"
+  }
+ ],
+ "IIFL": [
+  {
+   "score": -0.8,
+   "importance": 2.0,
+   "asof": "2026-12-22T06:37+05:30",
+   "headline": "IIFL Finance sinks 12% on Rs 9,292 crore tax penalty notice"
+  }
+ ],
+ "BELRISE": [
+  {
+   "score": 0.6,
+   "importance": 2.0,
+   "asof": "2026-12-22T06:37+05:30",
+   "headline": "Belrise jumps on roughly Rs 900 crore deal to buy Spain's AE Group"
   }
  ]
 }
