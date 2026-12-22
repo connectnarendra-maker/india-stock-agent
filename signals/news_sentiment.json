@@ -157,6 +157,12 @@
    "importance": 0.5,
    "asof": "2026-12-22T06:37+05:30",
    "headline": "Vodafone Idea gets small GST penalty order over FY23 input credit"
+  },
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-22T15:37+05:30",
+   "headline": "Vodafone Idea dips after GST order alleging excess input tax credit"
   }
  ],
  "VAML": [
@@ -237,6 +243,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
    "headline": "Shriram Finance set to join the Sensex from December 21"
+  },
+  {
+   "score": -0.3,
+   "importance": 0.5,
+   "asof": "2026-12-22T15:37+05:30",
+   "headline": "Shriram Finance among top Nifty laggards in broad sell-off"
   }
  ],
  "HONASA": [
@@ -449,6 +461,12 @@
    "importance": 0.5,
    "asof": "2026-12-21T14:36+05:30",
    "headline": "Capri Global shares slide over 5% in early trade without clear trigger"
+  },
+  {
+   "score": -0.6,
+   "importance": 1.5,
+   "asof": "2026-12-22T15:37+05:30",
+   "headline": "Capri Global trades below its QIP price amid gold-loan scrutiny"
   }
  ],
  "NH": [
@@ -495,6 +513,22 @@
    "importance": 1.0,
    "asof": "2026-12-22T10:37+05:30",
    "headline": "City Union Bank drops sharply without any explanatory filing"
+  }
+ ],
+ "SJVN": [
+  {
+   "score": 0.6,
+   "importance": 1.5,
+   "asof": "2026-12-22T15:37+05:30",
+   "headline": "SJVN jumps around 17% on Tamil Nadu approval and battery storage deal"
+  }
+ ],
+ "SCI": [
+  {
+   "score": 0.3,
+   "importance": 1.0,
+   "asof": "2026-12-22T15:37+05:30",
+   "headline": "Shipping Corporation rises near 10% on volumes far above average"
   }
  ]
 }
