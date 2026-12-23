@@ -1,12 +1,6 @@
 {
  "TATASTEEL": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Tata Steel gains about 1.4% as metal stocks lead early trade"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-16T16:37+05:30",
@@ -14,18 +8,6 @@
   }
  ],
  "TCS": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "TCS among Nifty laggards as IT shares fall in morning trade"
-  },
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Mutual funds added about Rs 3,720 crore of TCS in November"
-  },
   {
    "score": -0.4,
    "importance": 1.0,
@@ -47,18 +29,6 @@
  ],
  "HDFCBANK": [
   {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Mutual funds net sold about Rs 7,540 crore of HDFC Bank in November"
-  },
-  {
-   "score": 0.1,
-   "importance": 1.0,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "HDFC Bank names three new independent directors including ex-World Bank CFO"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-16T16:37+05:30",
@@ -66,12 +36,6 @@
   }
  ],
  "RELIANCE": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Reliance tops mutual fund net buying list for November"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
@@ -89,12 +53,6 @@
   {
    "score": -0.3,
    "importance": 1.0,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Mutual funds net sold Bharti Airtel shares worth about Rs 5,660 crore in November"
-  },
-  {
-   "score": -0.3,
-   "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
    "headline": "Bharti Airtel slips about 1.75% among top Nifty losers"
   }
@@ -108,12 +66,6 @@
   }
  ],
  "SBIN": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Mutual funds cut SBI holding by about Rs 5,540 crore in November"
-  },
   {
    "score": -0.5,
    "importance": 1.0,
@@ -165,21 +117,7 @@
    "headline": "Vodafone Idea dips after GST order alleging excess input tax credit"
   }
  ],
- "VAML": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Vedanta Aluminium Metal among top early Nifty gainers on Wednesday"
-  }
- ],
  "ICICIBANK": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-16T10:37+05:30",
-   "headline": "Mutual funds trimmed ICICI Bank stake by about Rs 6,970 crore in November"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
