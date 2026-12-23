@@ -1,19 +1,5 @@
 {
- "TATASTEEL": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-16T16:37+05:30",
-   "headline": "Tata Steel gains over 1% as metals hold up"
-  }
- ],
  "TCS": [
-  {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-12-16T16:37+05:30",
-   "headline": "TCS down about 2.5% as IT stocks extend losses"
-  },
   {
    "score": -0.4,
    "importance": 1.0,
@@ -27,21 +13,7 @@
    "headline": "TCS climbs 1.8% as IT index gains"
   }
  ],
- "HDFCBANK": [
-  {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-16T16:37+05:30",
-   "headline": "HDFC Bank closes slightly higher despite weak market"
-  }
- ],
  "RELIANCE": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-16T16:37+05:30",
-   "headline": "Reliance falls nearly 2.5% as oil and gas stocks weaken"
-  },
   {
    "score": 0.0,
    "importance": 0.5,
@@ -66,12 +38,6 @@
   }
  ],
  "SBIN": [
-  {
-   "score": -0.5,
-   "importance": 1.0,
-   "asof": "2026-12-16T16:37+05:30",
-   "headline": "SBI drops about 4% as PSU bank index slumps"
-  },
   {
    "score": 0.3,
    "importance": 0.5,
@@ -118,12 +84,6 @@
   }
  ],
  "ICICIBANK": [
-  {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-16T16:37+05:30",
-   "headline": "ICICI Bank slides about 2% in broad banking selloff"
-  },
   {
    "score": 0.15,
    "importance": 0.5,
