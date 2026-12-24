@@ -29,14 +29,6 @@
    "headline": "Bharti Airtel slips about 1.75% among top Nifty losers"
   }
  ],
- "BEL": [
-  {
-   "score": 0.15,
-   "importance": 0.5,
-   "asof": "2026-12-17T10:36+05:30",
-   "headline": "Bharat Electronics among early Nifty gainers on Thursday"
-  }
- ],
  "SBIN": [
   {
    "score": 0.3,
@@ -85,12 +77,6 @@
  ],
  "ICICIBANK": [
   {
-   "score": 0.15,
-   "importance": 0.5,
-   "asof": "2026-12-17T10:36+05:30",
-   "headline": "ICICI Bank edges up in weak market Thursday morning"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-18T09:37+05:30",
@@ -118,12 +104,6 @@
   }
  ],
  "SHRIRAMFIN": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-17T10:36+05:30",
-   "headline": "Shriram Finance among early Nifty losers, down about 1.7%"
-  },
   {
    "score": 0.3,
    "importance": 1.0,
