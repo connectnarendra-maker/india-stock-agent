@@ -27,6 +27,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
    "headline": "Bharti Airtel slips about 1.75% among top Nifty losers"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-24T14:37+05:30",
+   "headline": "Bharti Airtel among top Nifty losers with heavy turnover"
   }
  ],
  "SBIN": [
@@ -231,6 +237,12 @@
    "importance": 1.5,
    "asof": "2026-12-21T09:37+05:30",
    "headline": "United Spirits closes Rs 16,660 crore sale of RCB IPL franchise"
+  },
+  {
+   "score": -0.4,
+   "importance": 1.5,
+   "asof": "2026-12-24T14:37+05:30",
+   "headline": "United Spirits drops up to 8% after finalising RCB franchise sale"
   }
  ],
  "GESHIP": [
@@ -415,6 +427,14 @@
    "importance": 1.0,
    "asof": "2026-12-23T15:36+05:30",
    "headline": "Bosch rises as shares trade ex-date for 1:5 split and 3:1 bonus"
+  }
+ ],
+ "JUBLINGREA": [
+  {
+   "score": 0.6,
+   "importance": 1.5,
+   "asof": "2026-12-24T14:37+05:30",
+   "headline": "Jubilant Ingrevia jumps 13% on exclusive personal-care molecule mandate"
   }
  ]
 }
