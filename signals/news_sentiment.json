@@ -31,12 +31,6 @@
  ],
  "SBIN": [
   {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-18T12:36+05:30",
-   "headline": "SBI among top Sensex gainers as PSU bank index rises 2%"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-18T15:36+05:30",
@@ -119,12 +113,6 @@
  ],
  "PREMIERENE": [
   {
-   "score": -0.6,
-   "importance": 1.0,
-   "asof": "2026-12-18T12:36+05:30",
-   "headline": "Premier Energies slumps about 11%, leads Nifty Midcap 100 losers"
-  },
-  {
    "score": -0.4,
    "importance": 0.5,
    "asof": "2026-12-18T13:36+05:30",
@@ -138,12 +126,6 @@
   }
  ],
  "BSE": [
-  {
-   "score": 0.5,
-   "importance": 1.0,
-   "asof": "2026-12-18T12:36+05:30",
-   "headline": "BSE shares rise about 7%, leading capital market stocks"
-  },
   {
    "score": 0.6,
    "importance": 1.5,
