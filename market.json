@@ -1,0 +1,222 @@
+{
+ "asof_ist": "2026-12-25T20:40+05:30",
+ "price_bar_date": "2026-12-24",
+ "indices": {
+  "NIFTY50": {
+   "level": 25280.4,
+   "chg_pct": -0.96,
+   "ret_1m": -2.09,
+   "ret_1y": -2.24
+  },
+  "NIFTY500": {
+   "level": 23664.05,
+   "chg_pct": -0.9,
+   "ret_1m": -1.5,
+   "ret_1y": 0.4
+  }
+ },
+ "breadth": {
+  "above_200dma_pct": 41.7,
+  "advancers": 125,
+  "decliners": 377
+ },
+ "sectors": [
+  {
+   "sector": "Telecommunication",
+   "chg": -0.87,
+   "r1m": -4.97,
+   "score": 0.06,
+   "n": 11.0
+  },
+  {
+   "sector": "Textiles",
+   "chg": -0.93,
+   "r1m": -3.37,
+   "score": 0.05,
+   "n": 5.0
+  },
+  {
+   "sector": "Power",
+   "chg": -0.77,
+   "r1m": -2.83,
+   "score": 0.02,
+   "n": 19.0
+  },
+  {
+   "sector": "Realty",
+   "chg": -1.47,
+   "r1m": -1.99,
+   "score": 0.02,
+   "n": 14.0
+  },
+  {
+   "sector": "Automobile and Auto Components",
+   "chg": -0.78,
+   "r1m": -0.04,
+   "score": 0.01,
+   "n": 40.0
+  },
+  {
+   "sector": "Capital Goods",
+   "chg": -0.96,
+   "r1m": 0.41,
+   "score": 0.01,
+   "n": 69.0
+  },
+  {
+   "sector": "Consumer Services",
+   "chg": -1.0,
+   "r1m": -2.61,
+   "score": 0.01,
+   "n": 23.0
+  },
+  {
+   "sector": "Chemicals",
+   "chg": -0.58,
+   "r1m": 3.11,
+   "score": 0.0,
+   "n": 26.0
+  },
+  {
+   "sector": "Fast Moving Consumer Goods",
+   "chg": -1.14,
+   "r1m": -4.31,
+   "score": 0.0,
+   "n": 28.0
+  },
+  {
+   "sector": "Construction Materials",
+   "chg": -0.96,
+   "r1m": -12.87,
+   "score": 0.0,
+   "n": 11.0
+  },
+  {
+   "sector": "Consumer Durables",
+   "chg": -1.12,
+   "r1m": -7.66,
+   "score": 0.0,
+   "n": 16.0
+  },
+  {
+   "sector": "Construction",
+   "chg": -0.31,
+   "r1m": -1.12,
+   "score": -0.0,
+   "n": 13.0
+  },
+  {
+   "sector": "Healthcare",
+   "chg": -0.51,
+   "r1m": 4.56,
+   "score": -0.01,
+   "n": 44.0
+  },
+  {
+   "sector": "Financial Services",
+   "chg": -0.26,
+   "r1m": -4.48,
+   "score": -0.01,
+   "n": 98.0
+  },
+  {
+   "sector": "Information Technology",
+   "chg": -2.14,
+   "r1m": -1.68,
+   "score": -0.01,
+   "n": 25.0
+  },
+  {
+   "sector": "Services",
+   "chg": -1.11,
+   "r1m": -2.48,
+   "score": -0.02,
+   "n": 14.0
+  },
+  {
+   "sector": "Metals & Mining",
+   "chg": -0.32,
+   "r1m": -2.02,
+   "score": -0.02,
+   "n": 20.0
+  },
+  {
+   "sector": "Oil Gas & Consumable Fuels",
+   "chg": -0.5,
+   "r1m": -2.05,
+   "score": -0.02,
+   "n": 19.0
+  },
+  {
+   "sector": "Media Entertainment & Publication",
+   "chg": -0.62,
+   "r1m": -7.78,
+   "score": -0.03,
+   "n": 4.0
+  },
+  {
+   "sector": "Watchlist",
+   "chg": -0.6,
+   "r1m": -2.4,
+   "score": -0.06,
+   "n": 3.0
+  },
+  {
+   "sector": "Diversified",
+   "chg": -0.15,
+   "r1m": 0.33,
+   "score": -0.31,
+   "n": 1.0
+  }
+ ],
+ "top_gainers": [
+  "JUBLINGREA",
+  "GMDCLTD",
+  "YESBANK",
+  "HOMEFIRST",
+  "MMTC",
+  "LICHSGFIN",
+  "PFOCUS",
+  "INOXWIND",
+  "J&KBANK",
+  "JAINREC"
+ ],
+ "top_losers": [
+  "BOSCHLTD",
+  "SJVN",
+  "OLECTRA",
+  "BBOX",
+  "LODHA",
+  "COFORGE",
+  "SAGILITY",
+  "CARTRADE",
+  "VOLTAS",
+  "CGCL"
+ ],
+ "weights": {
+  "momentum": 0.2,
+  "trend": 0.1,
+  "quality": 0.2,
+  "value": 0.15,
+  "growth": 0.15,
+  "low_vol": 0.1,
+  "sentiment": 0.1
+ },
+ "data_meta": {
+  "run_at_ist": "2026-12-25T20:40+05:30",
+  "failures": {},
+  "notes": [],
+  "universe_source": "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
+  "latest_missing": 1,
+  "refreshed": {
+   "prices_hist": "2026-12-25T20:40:15.944987+05:30",
+   "latest": "2026-12-25T20:40:15.944987+05:30",
+   "fundamentals": "2026-12-25T12:26:58.150334+05:30"
+  },
+  "universe_count": 503,
+  "indices": {
+   "NIFTY50": "^NSEI",
+   "NIFTY500": "^CRSLDX"
+  }
+ }
+}
