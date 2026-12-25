@@ -1,12 +1,6 @@
 {
  "TCS": [
   {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-12-18T09:37+05:30",
-   "headline": "TCS falls about 2.7% amid broad IT sector selling"
-  },
-  {
    "score": 0.2,
    "importance": 0.5,
    "asof": "2026-12-18T16:37+05:30",
@@ -89,12 +83,6 @@
  ],
  "ICICIBANK": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-18T09:37+05:30",
-   "headline": "ICICI Bank among top Nifty gainers in flat session"
-  },
-  {
    "score": -0.3,
    "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
@@ -119,12 +107,6 @@
   {
    "score": 0.3,
    "importance": 1.0,
-   "asof": "2026-12-18T09:37+05:30",
-   "headline": "Shriram Finance to join Sensex, replacing Trent from 18 Dec"
-  },
-  {
-   "score": 0.3,
-   "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
    "headline": "Shriram Finance set to join the Sensex from December 21"
   },
@@ -133,14 +115,6 @@
    "importance": 0.5,
    "asof": "2026-12-22T15:37+05:30",
    "headline": "Shriram Finance among top Nifty laggards in broad sell-off"
-  }
- ],
- "ZYDUSLIFE": [
-  {
-   "score": 0.3,
-   "importance": 0.5,
-   "asof": "2026-12-18T09:37+05:30",
-   "headline": "Zydus Lifesciences jumps 6.4% as pharma stocks lead market"
   }
  ],
  "PREMIERENE": [
@@ -439,6 +413,14 @@
    "importance": 1.5,
    "asof": "2026-12-24T14:37+05:30",
    "headline": "Jubilant Ingrevia jumps 13% on exclusive personal-care molecule mandate"
+  }
+ ],
+ "BEL": [
+  {
+   "score": 0.4,
+   "importance": 1.5,
+   "asof": "2026-12-25T10:36+05:30",
+   "headline": "Bharat Electronics reports fresh orders worth about Rs 1,035 crore"
   }
  ]
 }
