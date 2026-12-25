@@ -79,6 +79,12 @@
    "importance": 1.0,
    "asof": "2026-12-22T15:37+05:30",
    "headline": "Vodafone Idea dips after GST order alleging excess input tax credit"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-25T06:37+05:30",
+   "headline": "Vodafone Idea discloses another small GST penalty order from Punjab"
   }
  ],
  "ICICIBANK": [
@@ -183,6 +189,12 @@
    "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
    "headline": "Yes Bank gains about 4.8%, among top midcap gainers"
+  },
+  {
+   "score": 0.6,
+   "importance": 1.5,
+   "asof": "2026-12-25T06:37+05:30",
+   "headline": "Yes Bank rises nearly 7% as SMFG signals openness to larger stake"
   }
  ],
  "BBOX": [
