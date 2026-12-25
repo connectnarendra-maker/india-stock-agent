@@ -31,12 +31,6 @@
  ],
  "SBIN": [
   {
-   "score": 0.2,
-   "importance": 0.5,
-   "asof": "2026-12-18T15:36+05:30",
-   "headline": "SBI among top Nifty gainers in Friday midday trade"
-  },
-  {
    "score": 0.5,
    "importance": 1.0,
    "asof": "2026-12-18T16:37+05:30",
@@ -133,14 +127,6 @@
    "importance": 1.5,
    "asof": "2026-12-25T06:37+05:30",
    "headline": "Yes Bank rises nearly 7% as SMFG signals openness to larger stake"
-  }
- ],
- "BBOX": [
-  {
-   "score": 0.7,
-   "importance": 1.5,
-   "asof": "2026-12-18T15:36+05:30",
-   "headline": "Black Box wins about $140 million US hyperscaler data-centre order"
   }
  ],
  "WAAREEENER": [
