@@ -1,12 +1,4 @@
 {
- "RELIANCE": [
-  {
-   "score": 0.0,
-   "importance": 0.5,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "Reliance dissolves dormant China step-down unit Radisys Shanghai"
-  }
- ],
  "BHARTIARTL": [
   {
    "score": -0.2,
@@ -45,12 +37,6 @@
  ],
  "MAHABANK": [
   {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "Bank of Maharashtra reports cyber incident, says impact not material"
-  },
-  {
    "score": -0.4,
    "importance": 1.0,
    "asof": "2026-12-21T11:36+05:30",
@@ -75,56 +61,10 @@
  ],
  "UNITDSPR": [
   {
-   "score": 0.5,
-   "importance": 1.5,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "United Spirits closes Rs 16,660 crore sale of RCB IPL franchise"
-  },
-  {
    "score": -0.4,
    "importance": 1.5,
    "asof": "2026-12-24T14:37+05:30",
    "headline": "United Spirits drops up to 8% after finalising RCB franchise sale"
-  }
- ],
- "GESHIP": [
-  {
-   "score": 0.2,
-   "importance": 1.0,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "Great Eastern Shipping contracts to buy a secondhand MR tanker"
-  }
- ],
- "INDUSINDBK": [
-  {
-   "score": 0.4,
-   "importance": 1.5,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "RBI clears Kotak to take up to 9.99% stake in IndusInd"
-  }
- ],
- "DRREDDY": [
-  {
-   "score": -0.5,
-   "importance": 1.5,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "USFDA issues complete response letter on Dr Reddy's abatacept biosimilar"
-  }
- ],
- "AUROPHARMA": [
-  {
-   "score": 0.2,
-   "importance": 1.5,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "Aurobindo unit to buy 70% of Lightning Intermediate for $115.5 million"
-  }
- ],
- "INDIGO": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-21T09:37+05:30",
-   "headline": "IndiGo board approves deals for over 1,000 LEAP engines and MRO unit"
   }
  ],
  "HAL": [
