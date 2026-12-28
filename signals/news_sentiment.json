@@ -67,30 +67,10 @@
  ],
  "CGCL": [
   {
-   "score": -0.1,
-   "importance": 1.5,
-   "asof": "2026-12-21T13:37+05:30",
-   "headline": "Capri Global raises Rs 3,500 crore through its second QIP"
-  },
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-21T14:36+05:30",
-   "headline": "Capri Global shares slide over 5% in early trade without clear trigger"
-  },
-  {
    "score": -0.6,
    "importance": 1.5,
    "asof": "2026-12-22T15:37+05:30",
    "headline": "Capri Global trades below its QIP price amid gold-loan scrutiny"
-  }
- ],
- "NH": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-21T13:37+05:30",
-   "headline": "Narayana Hrudayalaya slides nearly 8% in early trade without stated trigger"
   }
  ],
  "VOGL": [
