@@ -9,24 +9,10 @@
  ],
  "IDEA": [
   {
-   "score": -0.3,
-   "importance": 1.0,
-   "asof": "2026-12-22T15:37+05:30",
-   "headline": "Vodafone Idea dips after GST order alleging excess input tax credit"
-  },
-  {
    "score": -0.2,
    "importance": 0.5,
    "asof": "2026-12-25T06:37+05:30",
    "headline": "Vodafone Idea discloses another small GST penalty order from Punjab"
-  }
- ],
- "SHRIRAMFIN": [
-  {
-   "score": -0.3,
-   "importance": 0.5,
-   "asof": "2026-12-22T15:37+05:30",
-   "headline": "Shriram Finance among top Nifty laggards in broad sell-off"
   }
  ],
  "YESBANK": [
@@ -63,30 +49,6 @@
    "headline": "United Spirits drops up to 8% after finalising RCB franchise sale"
   }
  ],
- "CGCL": [
-  {
-   "score": -0.6,
-   "importance": 1.5,
-   "asof": "2026-12-22T15:37+05:30",
-   "headline": "Capri Global trades below its QIP price amid gold-loan scrutiny"
-  }
- ],
- "SJVN": [
-  {
-   "score": 0.6,
-   "importance": 1.5,
-   "asof": "2026-12-22T15:37+05:30",
-   "headline": "SJVN jumps around 17% on Tamil Nadu approval and battery storage deal"
-  }
- ],
- "SCI": [
-  {
-   "score": 0.3,
-   "importance": 1.0,
-   "asof": "2026-12-22T15:37+05:30",
-   "headline": "Shipping Corporation rises near 10% on volumes far above average"
-  }
- ],
  "BOSCHLTD": [
   {
    "score": 0.4,
@@ -121,6 +83,12 @@
    "importance": 1.0,
    "asof": "2026-12-29T13:37+05:30",
    "headline": "BEL slides about 3% as defence stocks lead Nifty losers"
+  },
+  {
+   "score": -0.2,
+   "importance": 0.5,
+   "asof": "2026-12-29T16:37+05:30",
+   "headline": "BEL tops Nifty losers as defensive rotation hits banks and realty"
   }
  ],
  "VAML": [
