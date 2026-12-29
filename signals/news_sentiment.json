@@ -130,5 +130,37 @@
    "asof": "2026-12-29T13:37+05:30",
    "headline": "Vedanta Aluminium buyback record date falls today; Rs 425 per share offer"
   }
+ ],
+ "BANDHANBNK": [
+  {
+   "score": -0.5,
+   "importance": 1.5,
+   "asof": "2026-12-29T14:36+05:30",
+   "headline": "Bandhan Bank slips after disclosing a cybersecurity incident"
+  }
+ ],
+ "EMAMILTD": [
+  {
+   "score": 0.4,
+   "importance": 0.5,
+   "asof": "2026-12-29T14:36+05:30",
+   "headline": "Emami climbs nearly 8% intraday on heavy volume without fresh announcement"
+  }
+ ],
+ "HUDCO": [
+  {
+   "score": 0.4,
+   "importance": 0.5,
+   "asof": "2026-12-29T14:36+05:30",
+   "headline": "HUDCO gains about 7% intraday against a falling market"
+  }
+ ],
+ "HDFCBANK": [
+  {
+   "score": -0.3,
+   "importance": 1.0,
+   "asof": "2026-12-29T14:36+05:30",
+   "headline": "HDFC Bank down over 14% in 2026, risking first annual loss in years"
+  }
  ]
 }
