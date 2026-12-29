@@ -7,21 +7,7 @@
    "headline": "Bharti Airtel among top Nifty losers with heavy turnover"
   }
  ],
- "SBIN": [
-  {
-   "score": -0.4,
-   "importance": 1.0,
-   "asof": "2026-12-22T06:37+05:30",
-   "headline": "SBI falls about 2.8% amid PSU bank sell-off"
-  }
- ],
  "IDEA": [
-  {
-   "score": -0.1,
-   "importance": 0.5,
-   "asof": "2026-12-22T06:37+05:30",
-   "headline": "Vodafone Idea gets small GST penalty order over FY23 input credit"
-  },
   {
    "score": -0.3,
    "importance": 1.0,
@@ -75,32 +61,10 @@
  ],
  "VOGL": [
   {
-   "score": -0.6,
-   "importance": 1.5,
-   "asof": "2026-12-22T06:37+05:30",
-   "headline": "Vedanta Oil and Gas drops nearly 8% after Rajasthan legal setback"
-  },
-  {
    "score": -0.5,
    "importance": 1.0,
    "asof": "2026-12-22T10:37+05:30",
    "headline": "Vedanta Oil and Gas slides about 8% to a 52-week low"
-  }
- ],
- "IIFL": [
-  {
-   "score": -0.8,
-   "importance": 2.0,
-   "asof": "2026-12-22T06:37+05:30",
-   "headline": "IIFL Finance sinks 12% on Rs 9,292 crore tax penalty notice"
-  }
- ],
- "BELRISE": [
-  {
-   "score": 0.6,
-   "importance": 2.0,
-   "asof": "2026-12-22T06:37+05:30",
-   "headline": "Belrise jumps on roughly Rs 900 crore deal to buy Spain's AE Group"
   }
  ],
  "CUB": [
