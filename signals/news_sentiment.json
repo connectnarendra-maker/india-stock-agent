@@ -1,12 +1,4 @@
 {
- "BHARTIARTL": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-24T14:37+05:30",
-   "headline": "Bharti Airtel among top Nifty losers with heavy turnover"
-  }
- ],
  "IDEA": [
   {
    "score": -0.2,
@@ -39,22 +31,12 @@
    "importance": 1.5,
    "asof": "2026-12-29T12:37+05:30",
    "headline": "SMFG reportedly seeks majority in Yes Bank as board weighs equity raise"
-  }
- ],
- "UNITDSPR": [
+  },
   {
-   "score": -0.4,
-   "importance": 1.5,
-   "asof": "2026-12-24T14:37+05:30",
-   "headline": "United Spirits drops up to 8% after finalising RCB franchise sale"
-  }
- ],
- "JUBLINGREA": [
-  {
-   "score": 0.6,
-   "importance": 1.5,
-   "asof": "2026-12-24T14:37+05:30",
-   "headline": "Jubilant Ingrevia jumps 13% on exclusive personal-care molecule mandate"
+   "score": -0.2,
+   "importance": 2.0,
+   "asof": "2026-12-31T14:37+05:30",
+   "headline": "Yes Bank board clears SMBC majority-control deal; stock slides about 7%"
   }
  ],
  "BEL": [
