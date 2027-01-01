@@ -1,19 +1,5 @@
 {
- "IDEA": [
-  {
-   "score": -0.2,
-   "importance": 0.5,
-   "asof": "2026-12-25T06:37+05:30",
-   "headline": "Vodafone Idea discloses another small GST penalty order from Punjab"
-  }
- ],
  "YESBANK": [
-  {
-   "score": 0.6,
-   "importance": 1.5,
-   "asof": "2026-12-25T06:37+05:30",
-   "headline": "Yes Bank rises nearly 7% as SMFG signals openness to larger stake"
-  },
   {
    "score": 0.6,
    "importance": 1.5,
@@ -49,6 +35,12 @@
    "importance": 1.0,
    "asof": "2026-12-31T17:36+05:30",
    "headline": "Yes Bank slides about 4.5% as brokerage flags EPS dilution from SMBC deal"
+  },
+  {
+   "score": -0.2,
+   "importance": 1.0,
+   "asof": "2027-01-01T07:36+05:30",
+   "headline": "Yes Bank slips 3.2% as SMBC control deal raises dilution worries"
   }
  ],
  "BEL": [
