@@ -45,12 +45,6 @@
  ],
  "BEL": [
   {
-   "score": 0.4,
-   "importance": 1.5,
-   "asof": "2026-12-25T10:36+05:30",
-   "headline": "Bharat Electronics reports fresh orders worth about Rs 1,035 crore"
-  },
-  {
    "score": -0.3,
    "importance": 1.0,
    "asof": "2026-12-29T13:37+05:30",
@@ -107,6 +101,14 @@
    "importance": 0.5,
    "asof": "2026-12-30T14:37+05:30",
    "headline": "HDFC Bank set for first annual decline in over a decade"
+  }
+ ],
+ "CUPID": [
+  {
+   "score": 0.3,
+   "importance": 1.5,
+   "asof": "2027-01-01T10:36+05:30",
+   "headline": "Cupid guides to record December-quarter profit after steep two-day fall"
   }
  ]
 }
